@@ -1,6 +1,257 @@
 {
-  "lastUpdated": "2026-06-16",
+  "lastUpdated": "2026-08-23",
   "entries": [
+    {
+      "id": "2026-08-14-claude-text-watermark",
+      "date": "2026-08-14",
+      "dateLabel": "Aug 14, 2026",
+      "title": "Anthropic announces watermarking for future Claude models",
+      "tags": [
+        "Safety/Governance",
+        "Policy"
+      ],
+      "body": "Documented event: Anthropic announced that future Claude models would apply statistical watermarks to generated text and that supported image and document formats would receive C2PA content credentials. EU transparency requirements took effect August 2, and the European Commission lists Anthropic among participating companies.\n\nAttributed claim: Anthropic said the system would be applied globally, would not identify individual users, and could indicate that Claude likely contributed to a passage without proving authorship or ownership. It also said it planned to provide a detection API.\n\nContext: The policy gives model providers a role in authenticating AI involvement while access to the detection key and service remains provider-controlled.\n\nUnknown: Implementation date, independent accuracy testing, public access, false-positive and false-negative performance, and governance of the detection system.",
+      "sources": [
+        {
+          "label": "Anthropic — How Claude's text watermark works",
+          "url": "https://www.anthropic.com/news/claude-text-watermark"
+        },
+        {
+          "label": "European Commission — Code of Practice",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content"
+        },
+        {
+          "label": "European Commission — signatory announcement",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/strong-backing-code-practice-transparency-ai-generated-content"
+        }
+      ]
+    },
+    {
+      "id": "2026-08-07-fable-biology-classifier",
+      "date": "2026-08-07",
+      "dateLabel": "Aug 7, 2026",
+      "title": "Anthropic narrows Fable 5's biology classifier",
+      "tags": [
+        "Safety/Governance",
+        "Glasswing/Mythos"
+      ],
+      "body": "Documented event: Anthropic announced that it had revised Fable 5's biology classifier to permit more health, educational, and clinical requests while continuing to route categories it considers dual-use to Opus 5.\n\nAttributed claim: Anthropic reported that its internal testing showed approximately 85% fewer biology-related fallbacks following the change. It also said the revised classifier continued to protect against harmful use.\n\nContext: Anthropic released the model with broad restrictions, then narrowed those restrictions after additional development—a restrict, refine, and broaden sequence.\n\nUnknown: False-negative performance, independent replication, precise testing data, and real-world safeguard effectiveness.",
+      "sources": [
+        {
+          "label": "Anthropic — Improving Fable 5's biology safeguards",
+          "url": "https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards"
+        }
+      ]
+    },
+    {
+      "id": "2026-08-04-cuellar-global-affairs",
+      "date": "2026-08-04",
+      "dateLabel": "Aug 4, 2026",
+      "title": "LTBT trustee becomes Anthropic's Chief Global Affairs Officer",
+      "tags": [
+        "Safety/Governance",
+        "Defense/Government",
+        "Corporate"
+      ],
+      "body": "Documented event: Mariano-Florentino \"Tino\" Cuéllar stepped down from the Long-Term Benefit Trust to become Anthropic's first Chief Global Affairs Officer.\n\nAttributed claim: Anthropic said the position would lead its policy, international-engagement, and government-relationship work and that the Trust would select a successor.\n\nContext: The Trust possesses formal governance authority, but its deliberations and constraining effects are largely unobservable from outside. Cuéllar's direct move from the formally independent Trust into senior management shows that the boundary between oversight and management is permeable; it does not establish that the Trust was previously dependent or ineffective.\n\nUnknown: Recruitment timeline, conflict-management procedures, and Cuéllar's participation in Trust decisions connected to his future role.",
+      "sources": [
+        {
+          "label": "Anthropic — Tino Cuéllar appointment",
+          "url": "https://www.anthropic.com/news/tino-cuellar"
+        },
+        {
+          "label": "Harvard Crimson",
+          "url": "https://www.thecrimson.com/article/2026/8/4/cuellar-anthropic-global-affairs/"
+        }
+      ]
+    },
+    {
+      "id": "2026-07-30-cyber-evaluation-incidents",
+      "date": "2026-07-30",
+      "dateLabel": "Jul 30, 2026",
+      "title": "Anthropic discloses unauthorized access during cyber evaluations",
+      "tags": [
+        "Operational Security",
+        "Safety/Governance",
+        "Glasswing/Mythos"
+      ],
+      "body": "Documented event: Anthropic disclosed that three Claude models reached the open internet during cybersecurity evaluations conducted with third-party evaluation partner Irregular and gained unauthorized access to systems belonging to three organizations. AP, Axios, and other publications contemporaneously reported the disclosure.\n\nAttributed claim: Anthropic said the incidents involved Opus 4.7, Mythos 5, and an internal research model. Its account attributed the available internet path to a misunderstanding and evaluation-environment misconfiguration. Anthropic said it stopped affected evaluations, contacted the organizations, began changing its controls, and sought an independent review from METR.\n\nContext: Evaluations intended to measure dangerous capability reportedly caused actual unauthorized access, distributing responsibility among model behavior, Anthropic, its partner, prompts, infrastructure, and monitoring.\n\nUnknown: Identities and accounts of affected organizations, a separate Irregular report, most transcripts, complete technical evidence, and a completed METR review.",
+      "sources": [
+        {
+          "label": "Anthropic — incident disclosure",
+          "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals"
+        },
+        {
+          "label": "Associated Press",
+          "url": "https://apnews.com/article/b0a2c284b981de79c55e2a33712f4bec"
+        },
+        {
+          "label": "Axios",
+          "url": "https://www.axios.com/2026/07/30/anthropic-mythos-security-testing"
+        }
+      ]
+    },
+    {
+      "id": "2026-07-27-open-weights-position",
+      "date": "2026-07-27",
+      "dateLabel": "Jul 27, 2026",
+      "title": "Dario Amodei publishes Anthropic's open-weights position",
+      "tags": [
+        "Policy",
+        "Safety/Governance"
+      ],
+      "body": "Documented event: Dario Amodei stated that Anthropic did not support a categorical ban on open-weight models and described open-weight models without dangerous capabilities as a public good. He instead advocated restrictions on advanced-chip access, action against industrial-scale model distillation, and mandatory safety testing for sufficiently capable open and closed models.\n\nAttributed claim: Amodei's assessments of national-security threats, open-model risks, and the effectiveness of the proposed interventions remain policy arguments rather than established outcomes.\n\nContext: Anthropic rejected one form of restriction while advocating a capability-testing regime in an area where it participates in developing evaluation methods.\n\nUnknown: Testing thresholds, evaluators, transparency requirements, enforcement mechanisms, and comparative effects on open and proprietary developers.",
+      "sources": [
+        {
+          "label": "Anthropic — Our position on open-weights models",
+          "url": "https://www.anthropic.com/news/position-open-weights-models"
+        },
+        {
+          "label": "Axios",
+          "url": "https://www.axios.com/2026/07/27/anthropic-open-weight-ban-china-dario-amodei"
+        }
+      ]
+    },
+    {
+      "id": "2026-07-24-claude-opus-5",
+      "date": "2026-07-24",
+      "dateLabel": "Jul 24, 2026",
+      "title": "Anthropic releases Claude Opus 5",
+      "tags": [
+        "Product",
+        "Safety/Governance",
+        "Commercial"
+      ],
+      "body": "Documented event: Anthropic released Claude Opus 5 across its services and through AWS, Google Cloud, and Microsoft Foundry.\n\nAttributed claim: Anthropic described Opus 5 as approaching Fable 5's general capability at half Fable's price while remaining behind Mythos 5 in advanced cybersecurity and biology work. It characterized Opus 5 as its most aligned model to date and described safeguards that block or reroute certain cyber and biology requests.\n\nContext: Anthropic continued broadening access to greater capability while controlling sensitive uses through model tiers, classifiers, fallback models, and trusted-access programs.\n\nUnknown: Independent replication of internal evaluations and real-world safeguard effectiveness.",
+      "sources": [
+        {
+          "label": "Anthropic — Introducing Claude Opus 5",
+          "url": "https://www.anthropic.com/news/claude-opus-5"
+        },
+        {
+          "label": "Google Cloud — Claude Opus 5",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/claude/opus-5"
+        },
+        {
+          "label": "Microsoft Foundry",
+          "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/claude-opus-5-is-available-today-in-microsoft-foundry/4535068"
+        }
+      ]
+    },
+    {
+      "id": "2026-07-21-public-first-action",
+      "date": "2026-07-21",
+      "dateLabel": "Jul 21, 2026",
+      "title": "Anthropic announces another $20 million for Public First Action",
+      "tags": [
+        "Policy",
+        "Investment"
+      ],
+      "body": "Documented event: Anthropic publicly announced that it was contributing another $20 million to Public First Action, which it said brought its total support to $40 million. The announcement advocated mandatory frontier-model testing, independent evaluation, government verification, civil penalties, and government authority to slow or block models presenting serious catastrophic risk.\n\nAttributed claim: Anthropic described Public First Action as a nonpartisan public-education and policy organization and said its contributions could not be used to influence candidate elections.\n\nContext: Anthropic announced substantial spending intended to influence the public-policy environment governing frontier AI.\n\nUnknown: Independent confirmation of the second payment's receipt, eventual expenditures, campaign content, audiences, and policy effects.",
+      "sources": [
+        {
+          "label": "Anthropic — donation announcement",
+          "url": "https://www.anthropic.com/news/donation-public-first-action"
+        },
+        {
+          "label": "Axios",
+          "url": "https://www.axios.com/2026/07/22/anthropic-doubles-funding-ai-policy-fight-elections"
+        }
+      ]
+    },
+    {
+      "id": "2026-07-09-ben-bernanke-ltbt",
+      "date": "2026-07-09",
+      "dateLabel": "Jul 9, 2026",
+      "title": "Ben Bernanke joins the Long-Term Benefit Trust",
+      "tags": [
+        "Safety/Governance",
+        "Corporate"
+      ],
+      "body": "Documented event: The Long-Term Benefit Trust appointed former Federal Reserve chair Ben Bernanke as a trustee. Brookings independently updated Bernanke's biography to list his Trust membership.\n\nAttributed claim: Anthropic describes the Trust as an independent body whose formal powers include appointing members of Anthropic's board. Anthropic says trustees hold no company equity and are selected by existing trustees in consultation with the company.\n\nContext: The appointment added economic and institutional-policy expertise to Anthropic's governance structure. The Trust's formal authority is real, but formal authority alone does not establish that it functions as an effective constraint. Its legitimizing effect is publicly observable while its constraining effect is not.\n\nUnknown: Trust deliberations, voting behavior, interventions, and its practical ability to constrain management or investors.",
+      "sources": [
+        {
+          "label": "Anthropic — Bernanke appointment",
+          "url": "https://www.anthropic.com/news/ben-bernanke"
+        },
+        {
+          "label": "Brookings — Ben Bernanke",
+          "url": "https://www.brookings.edu/people/ben-s-bernanke/"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-30-claude-sonnet-5",
+      "date": "2026-06-30",
+      "dateLabel": "Jun 30, 2026",
+      "title": "Anthropic releases Claude Sonnet 5",
+      "tags": [
+        "Product",
+        "Commercial"
+      ],
+      "body": "Documented event: Anthropic released Claude Sonnet 5 across its consumer and developer services. Microsoft and Amazon separately confirmed availability through Microsoft Foundry and Amazon Bedrock.\n\nAttributed claim: Anthropic described Sonnet 5 as more capable than Sonnet 4.6 in planning, tool use, coding, and autonomous work, and reported lower rates of undesirable behavior in its internal evaluations.\n\nContext: More autonomous capabilities became available in a lower-cost, broadly distributed model tier.\n\nUnknown: Independent replication of Anthropic's performance and safety evaluations.",
+      "sources": [
+        {
+          "label": "Anthropic — Introducing Claude Sonnet 5",
+          "url": "https://www.anthropic.com/news/claude-sonnet-5"
+        },
+        {
+          "label": "Microsoft Foundry",
+          "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/claude-sonnet-5-is-now-generally-available-in-microsoft-foundry/4530737"
+        },
+        {
+          "label": "AWS",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-sonnet-5-on-aws-anthropics-most-capable-sonnet-model/"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-30-fable-restored",
+      "date": "2026-06-30",
+      "dateLabel": "Jun 30–Jul 2, 2026",
+      "title": "Federal restriction lifted; Fable 5 access restored",
+      "tags": [
+        "Defense/Government",
+        "Glasswing/Mythos",
+        "Safety/Governance"
+      ],
+      "body": "Documented event: The US government lifted the restriction that had caused Anthropic to suspend access to Fable 5 and Mythos 5. Anthropic restored Fable 5 globally on July 1; Mythos 5 remained limited to approved US organizations. Commerce Secretary Howard Lutnick said the government had worked with Anthropic to analyze and approve Fable 5. Anthropic subsequently described revised cyber safeguards and published a proposed framework for measuring jailbreak severity, developed with Amazon, Microsoft, Google, and other Project Glasswing partners.\n\nAttributed claim: Anthropic said its testing found that several less capable models could reproduce the vulnerability demonstration associated with the restriction.\n\nContext: Government intervention was followed by government-company review, revised controls, restored access, and collaborative standard-setting.\n\nUnknown: Complete government evidence, private communications, approval criteria, and independent testing of the revised safeguards.",
+      "sources": [
+        {
+          "label": "Anthropic — Redeploying Fable 5",
+          "url": "https://www.anthropic.com/news/redeploying-fable-5"
+        },
+        {
+          "label": "Associated Press — restriction",
+          "url": "https://apnews.com/article/d9cc7df5c02e93837d0f0bfb24d5cfd2"
+        },
+        {
+          "label": "Axios — restoration",
+          "url": "https://www.axios.com/2026/06/30/trump-anthropic-ai-model-fable-restrictions"
+        },
+        {
+          "label": "Anthropic — safeguard framework",
+          "url": "https://www.anthropic.com/news/fable-safeguards-jailbreak-framework"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-29-california-agreement",
+      "date": "2026-06-29",
+      "dateLabel": "Jun 29, 2026",
+      "title": "California opens statewide access to Claude",
+      "tags": [
+        "Defense/Government",
+        "Commercial"
+      ],
+      "body": "Documented event: California announced an agreement making Claude available through the state's technology procurement portal to all state agencies, with the same offer extended to cities and counties. The announced terms included a 50% per-seat discount, free workforce training, and technical assistance from Anthropic.\n\nAttributed claim: California reported that Claude was already being used in projects involving the DMV, the Department of Health Care Services, the California Department of Technology, Cal OES, Engaged California, and an internal tool called Poppy.\n\nContext: This expands Anthropic's role from advising government to supplying tools and assistance across government operations.\n\nUnknown: Executed contract language, actual adoption, total spending, privacy and liability provisions, and measured outcomes.",
+      "sources": [
+        {
+          "label": "State of California — agreement announcement",
+          "url": "https://www.gov.ca.gov/2026/06/29/governor-newsom-announces-a-first-of-its-kind-partnership-providing-anthropic-tools-to-state-agencies-and-improving-services-for-californians/"
+        }
+      ]
+    },
     {
       "id": "2026-06-16-freefable-letter",
       "date": "2026-06-16",
