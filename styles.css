@@ -304,6 +304,10 @@ a:hover {
   max-width: 60ch;
 }
 
+.page-content--wide {
+  max-width: 76ch;
+}
+
 .page-content h1 {
   font-family: var(--font-serif);
   font-weight: 400;
@@ -344,6 +348,71 @@ a:hover {
   font-size: 1.02rem;
   line-height: 1.7;
   margin-bottom: 0.35em;
+}
+
+.source-summary {
+  margin: 2rem 0 2.5rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--border-strong);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.source-record {
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.source-record h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1.12rem;
+}
+
+.source-record h2 a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.source-record h2 a:hover {
+  color: var(--accent);
+}
+
+.source-record .source-record__date {
+  margin-bottom: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.source-record ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.source-record li {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  line-height: 1.6;
+}
+
+.source-record li a {
+  color: var(--text-muted);
+  text-underline-offset: 3px;
+}
+
+.source-record li a:hover {
+  color: var(--accent);
+}
+
+.source-record .source-record__gap {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-faint);
 }
 
 /* ============================================================
