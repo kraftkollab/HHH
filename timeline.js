@@ -6,16 +6,11 @@
 
 (async function () {
   const timelineEl = document.getElementById('timeline');
-  const lastUpdatedEl = document.getElementById('last-updated');
 
   try {
     const response = await fetch('data/timeline.json', { cache: 'no-cache' });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
-
-    if (data.lastUpdated && lastUpdatedEl) {
-      lastUpdatedEl.textContent = formatDateLong(data.lastUpdated);
-    }
 
     const entries = [...data.entries].sort((a, b) => b.date.localeCompare(a.date));
 
@@ -71,7 +66,16 @@
     const paragraphs = entry.body.split(/\n\n+/);
     for (const para of paragraphs) {
       const p = document.createElement('p');
-      p.textContent = para.trim();
+      const text = para.trim();
+      const evidenceLabel = text.match(/^(Event|Claim|Context|Unknown):\s*/);
+      if (evidenceLabel) {
+        const strong = document.createElement('strong');
+        strong.textContent = `${evidenceLabel[1]}: `;
+        p.appendChild(strong);
+        p.appendChild(document.createTextNode(text.slice(evidenceLabel[0].length)));
+      } else {
+        p.textContent = text;
+      }
       bodyEl.appendChild(p);
     }
     article.appendChild(bodyEl);
@@ -119,10 +123,4 @@
     return article;
   }
 
-  function formatDateLong(iso) {
-    const [y, m, d] = iso.split('-').map(Number);
-    const months = ['January','February','March','April','May','June',
-                    'July','August','September','October','November','December'];
-    return `${months[m - 1]} ${d}, ${y}`;
-  }
 })();
