@@ -4,7 +4,6 @@
 (async function () {
   const summaryEl = document.getElementById('source-summary');
   const indexEl = document.getElementById('source-index');
-  const lastUpdatedEl = document.getElementById('last-updated');
 
   try {
     const response = await fetch('data/timeline.json', { cache: 'no-cache' });
@@ -58,18 +57,8 @@
       indexEl.appendChild(section);
     }
 
-    if (data.lastUpdated && lastUpdatedEl) {
-      lastUpdatedEl.textContent = formatDateLong(data.lastUpdated);
-    }
   } catch (error) {
     console.error('Failed to load source index:', error);
     summaryEl.textContent = 'The source index could not be loaded. Please refresh.';
-  }
-
-  function formatDateLong(iso) {
-    const [year, month, day] = iso.split('-').map(Number);
-    const months = ['January', 'February', 'March', 'April', 'May', 'June',
-                    'July', 'August', 'September', 'October', 'November', 'December'];
-    return `${months[month - 1]} ${day}, ${year}`;
   }
 })();
