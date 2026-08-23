@@ -71,7 +71,16 @@
     const paragraphs = entry.body.split(/\n\n+/);
     for (const para of paragraphs) {
       const p = document.createElement('p');
-      p.textContent = para.trim();
+      const text = para.trim();
+      const evidenceLabel = text.match(/^(Event|Claim|Context|Unknown):\s*/);
+      if (evidenceLabel) {
+        const strong = document.createElement('strong');
+        strong.textContent = `${evidenceLabel[1]}: `;
+        p.appendChild(strong);
+        p.appendChild(document.createTextNode(text.slice(evidenceLabel[0].length)));
+      } else {
+        p.textContent = text;
+      }
       bodyEl.appendChild(p);
     }
     article.appendChild(bodyEl);
