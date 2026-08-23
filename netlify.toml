@@ -10,3 +10,8 @@
   from = "/sources"
   to = "/sources.html"
   status = 200
+
+[[redirects]]
+  from = "/archive"
+  to = "/archive.html"
+  status = 200
