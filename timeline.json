@@ -1,0 +1,3078 @@
+{
+  "lastUpdated": "2026-12-07",
+  "entries": [
+    {
+      "id": "2021-02-03-anthropic-founded",
+      "date": "2021-02-03",
+      "dateLabel": "Feb 3, 2021",
+      "title": "Anthropic founded",
+      "tags": [
+        "Corporate"
+      ],
+      "entities": [
+        "OpenAI",
+        "Dario Amodei",
+        "Daniela Amodei"
+      ],
+      "body": "Registered in California by Dario Amodei, Daniela Amodei, and roughly nine former OpenAI researchers who left over disagreements about balancing capability and safety. Initial funding: $124 million. The company later incorporates as a Delaware Public Benefit Corporation, which imposes a dual fiduciary obligation: increase shareholder profits and prioritize the mission of ensuring transformative AI helps people and society flourish.",
+      "sources": []
+    },
+    {
+      "id": "2026-02-27-pentagon-ban",
+      "date": "2026-02-27",
+      "dateLabel": "Feb 27, 2026",
+      "title": "Presidential directive and supply chain risk designation",
+      "tags": [
+        "Defense/Government"
+      ],
+      "entities": [
+        "OpenAI",
+        "Department of War / Pentagon",
+        "White House"
+      ],
+      "body": "Trump directs all federal agencies to immediately cease using Anthropic's technology. Defense Secretary Pete Hegseth designates Anthropic a supply chain risk — the first time the designation has been applied to an American company. Hours later, OpenAI announces a Pentagon deal with the same three prohibitions Anthropic had refused, framed as voluntary commitments rather than contractual restrictions. Sam Altman later calls it 'opportunistic and sloppy.'",
+      "sources": [
+        {
+          "label": "Bloomberg Law — Altman: Pentagon deal looked 'opportunistic and sloppy'",
+          "url": "https://news.bloomberglaw.com/tech-and-telecom-law/openai-ceo-says-pentagon-deal-looked-opportunistic-and-sloppy"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Pentagon designation",
+          "position": 1,
+          "total": 10,
+          "prev": null,
+          "next": "2026-04-27-ninth-circuit-stays-government-appeal-of-prelimi"
+        }
+      ]
+    },
+    {
+      "id": "2026-04-27-ninth-circuit-stays-government-appeal-of-prelimi",
+      "date": "2026-04-27",
+      "dateLabel": "Apr 27, 2026",
+      "title": "Ninth Circuit stays government appeal of preliminary injunction",
+      "tags": [
+        "Litigation"
+      ],
+      "entities": [
+        "Judge Lin (N.D. Cal.)",
+        "D.C. Circuit",
+        "Ninth Circuit"
+      ],
+      "body": "The Ninth Circuit grants the government's motion to stay its appeal of Judge Lin's preliminary injunction (No. 26-2011) pending the D.C. Circuit's decision in No. 26-1049. The order directs the government to move for appropriate relief within 21 days after the D.C. Circuit case is resolved. The order describes the motion as unopposed; the docket shows Anthropic filed a response on April 24. MLex reported the stay on May 30.",
+      "sources": [
+        {
+          "label": "Justia — Ninth Circuit docket 26-2011",
+          "url": "https://dockets.justia.com/docket/circuit-courts/ca9/26-2011"
+        },
+        {
+          "label": "MLex (paywall)",
+          "url": "https://www.mlex.com/mlex/articles/2470586/us-appeal-of-loss-to-anthropic-stayed-by-us-ninth-circuit"
+        },
+        {
+          "label": "CourtListener docket 26-2011",
+          "url": "https://www.courtlistener.com/docket/73136734/anthropic-pbc-v-united-states-department-of-war-et-al/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Pentagon designation",
+          "position": 2,
+          "total": 10,
+          "prev": "2026-02-27-pentagon-ban",
+          "next": "2026-05-01-pentagon-eight-vendors"
+        }
+      ]
+    },
+    {
+      "id": "2026-04-29-rsp-v3-2",
+      "date": "2026-04-29",
+      "dateLabel": "Apr 29, 2026",
+      "title": "Responsible Scaling Policy v3.2 effective",
+      "tags": [
+        "Safety/Governance"
+      ],
+      "entities": [
+        "Long-Term Benefit Trust",
+        "Responsible Scaling Policy"
+      ],
+      "body": "RSP v3.2 takes effect. The most substantive change is the formalization of Long-Term Benefit Trust external review authority over capability and safety determinations.",
+      "sources": [
+        {
+          "label": "Anthropic — Responsible Scaling Policy",
+          "url": "https://www.anthropic.com/responsible-scaling-policy"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Long-Term Benefit Trust",
+          "position": 1,
+          "total": 6,
+          "prev": null,
+          "next": "2026-07-09-ben-bernanke-joins-the-long-term-benefit-trust"
+        },
+        {
+          "name": "Responsible Scaling Policy & roadmap",
+          "position": 1,
+          "total": 6,
+          "prev": null,
+          "next": "2026-05-05-frontier-safety-roadmap"
+        }
+      ]
+    },
+    {
+      "id": "2026-05-01-pentagon-eight-vendors",
+      "date": "2026-05-01",
+      "dateLabel": "May 1, 2026",
+      "title": "Pentagon signs classified-network AI contracts with eight vendors; Anthropic excluded",
+      "tags": [
+        "Defense/Government"
+      ],
+      "entities": [
+        "Amazon",
+        "Google",
+        "Microsoft",
+        "Nvidia",
+        "SpaceX / xAI",
+        "OpenAI",
+        "Department of War / Pentagon",
+        "Mythos / Fable"
+      ],
+      "body": "The Department of Defense signs classified-network AI contracts with eight vendors: OpenAI, Google, Microsoft, AWS, Nvidia, SpaceX, Oracle, and Reflection AI. Anthropic is explicitly excluded. Pentagon CTO Emil Michael publicly confirms that Anthropic remains blacklisted and characterizes Mythos as 'a separate national security moment.' This is the first concrete procurement action following the February 27 supply chain risk designation.",
+      "sources": [
+        {
+          "label": "CNBC — Emil Michael",
+          "url": "https://www.cnbc.com/2026/05/01/pentagon-anthropic-blacklist-mythos-michael.html"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Pentagon designation",
+          "position": 3,
+          "total": 10,
+          "prev": "2026-04-27-ninth-circuit-stays-government-appeal-of-prelimi",
+          "next": "2026-05-19-dc-circuit-oral-argument"
+        }
+      ]
+    },
+    {
+      "id": "2026-05-04-blackstone-goldman-jv",
+      "date": "2026-05-04",
+      "dateLabel": "May 4, 2026",
+      "title": "$1.5B joint venture with Blackstone, Goldman Sachs, and Hellman & Friedman",
+      "tags": [
+        "Investment",
+        "Commercial"
+      ],
+      "entities": [
+        "OpenAI",
+        "Wall Street banks"
+      ],
+      "body": "Anthropic announces a $1.5 billion joint venture with Blackstone, Goldman Sachs, and Hellman & Friedman. OpenAI announces its own joint venture the same day.",
+      "sources": []
+    },
+    {
+      "id": "2026-05-05-amodei-dimon-jpmorgan",
+      "date": "2026-05-05",
+      "dateLabel": "May 5, 2026",
+      "title": "Amodei appears onstage with Jamie Dimon for the first time",
+      "tags": [
+        "Commercial"
+      ],
+      "entities": [
+        "Dario Amodei",
+        "Wall Street banks"
+      ],
+      "body": "Dario Amodei appears onstage with JPMorgan CEO Jamie Dimon for the first time, at a JPMorgan event.",
+      "sources": []
+    },
+    {
+      "id": "2026-05-05-caisi-mou-expansion",
+      "date": "2026-05-05",
+      "dateLabel": "May 5, 2026",
+      "title": "CAISI MOU renegotiated; Google DeepMind, Microsoft, xAI added",
+      "tags": [
+        "Defense/Government",
+        "Safety/Governance"
+      ],
+      "entities": [
+        "Google",
+        "Microsoft",
+        "SpaceX / xAI",
+        "Commerce Department"
+      ],
+      "body": "NIST's Center for AI Standards and Innovation (CAISI) renegotiates its MOU with Anthropic and adds new pre-deployment testing MOUs with Google DeepMind, Microsoft, and xAI. The framework is now multi-company rather than Anthropic-specific.",
+      "sources": [
+        {
+          "label": "HPCwire on CAISI agreements",
+          "url": "https://www.hpcwire.com/off-the-wire/nists-caisi-announces-new-frontier-ai-testing-agreements-with-google-deepmind-microsoft-xai/"
+        }
+      ]
+    },
+    {
+      "id": "2026-05-05-frontier-safety-roadmap",
+      "date": "2026-05-05",
+      "dateLabel": "May 5, 2026",
+      "title": "Frontier Safety Roadmap updated; data retention removed; Moonshot R&D delayed",
+      "tags": [
+        "Safety/Governance"
+      ],
+      "entities": [
+        "Responsible Scaling Policy"
+      ],
+      "body": "Anthropic publishes an update to its Frontier Safety Roadmap. Data retention is removed from the roadmap entirely. The Moonshot R&D Phase 1 target is pushed from May 15 to September 30.",
+      "sources": [
+        {
+          "label": "Anthropic — Frontier Safety Roadmap archive",
+          "url": "https://www.anthropic.com/responsible-scaling-policy/updates"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Responsible Scaling Policy & roadmap",
+          "position": 2,
+          "total": 6,
+          "prev": "2026-04-29-rsp-v3-2",
+          "next": "2026-07-08-rsp-v3-4-takes-effect-internal-access-to-unredac"
+        }
+      ]
+    },
+    {
+      "id": "2026-05-11-bailey-fsb-briefing",
+      "date": "2026-05-11",
+      "dateLabel": "May 11, 2026",
+      "title": "Bank of England Governor requests FSB briefing on Mythos",
+      "tags": [
+        "Defense/Government",
+        "Glasswing/Mythos"
+      ],
+      "entities": [
+        "Financial regulators",
+        "Mythos / Fable"
+      ],
+      "body": "Bank of England Governor Andrew Bailey requests a Financial Stability Board briefing on Mythos cyber findings. Bailey's public statement on the request compares the situation to the Gulf crisis.",
+      "sources": []
+    },
+    {
+      "id": "2026-05-12-claude-code-deeplink-rce",
+      "date": "2026-05-12",
+      "dateLabel": "May 12, 2026",
+      "title": "Claude Code deeplink RCE disclosed",
+      "tags": [
+        "Operational Security"
+      ],
+      "entities": [
+        "Claude Code"
+      ],
+      "body": "Security researcher Joernchen of 0day.click discloses a remote code execution vulnerability in Claude Code's claude-cli:// deeplink handler. The flaw, in the eagerParseCliFlag function, scanned the entire command-line argument array for any string beginning with --settings= without tracking whether that string was an actual flag. The exploit fully bypasses Claude Code's workspace-trust dialog by pointing the deeplink's repo parameter at a repository the victim has already cloned and trusted locally. Anthropic patches in Claude Code v2.1.118. No CVE has been publicly associated as of the advisory date. Anthropic has published 29 Claude Code security advisories since June 2025, most with CVE identifiers; as of October 19, 2026, none is listed for this issue.",
+      "sources": [
+        {
+          "label": "Cybersecurity News",
+          "url": "https://cybersecuritynews.com/claude-code-rce-flaw/"
+        },
+        {
+          "label": "DevOps.com",
+          "url": "https://devops.com/attackers-can-exploit-a-claude-code-rce-flaw-to-take-command-of-system/"
+        },
+        {
+          "label": "OSV — Claude Code security advisories",
+          "url": "https://osv.dev/list?q=%40anthropic-ai%2Fclaude-code&ecosystem=npm"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Claude Code security",
+          "position": 1,
+          "total": 4,
+          "prev": null,
+          "next": "2026-05-20-socks5-bypass"
+        }
+      ]
+    },
+    {
+      "id": "2026-05-13-bessent-katayama",
+      "date": "2026-05-13",
+      "dateLabel": "May 13, 2026",
+      "title": "Bessent meets Katayama; Japan megabanks Mythos deal triggered",
+      "tags": [
+        "Defense/Government",
+        "Glasswing/Mythos"
+      ],
+      "entities": [
+        "Treasury",
+        "Japan",
+        "Mythos / Fable"
+      ],
+      "body": "Treasury Secretary Scott Bessent meets with Japan's Finance Minister Katayama. Reporting describes the meeting as the proximate trigger for granting Japan's three megabanks (Mitsubishi UFJ, Sumitomo Mitsui, and Mizuho) access to Mythos within roughly two weeks.",
+      "sources": [
+        {
+          "label": "Reuters via US News",
+          "url": "https://money.usnews.com/investing/news/articles/2026-05-13/japan-megabanks-to-gain-access-to-anthropics-mythos-in-about-two-weeks-source-says"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Mythos access & Glasswing",
+          "position": 1,
+          "total": 7,
+          "prev": null,
+          "next": "2026-05-22-glasswing-initial-update"
+        }
+      ]
+    },
+    {
+      "id": "2026-05-14-bartz-fairness-hearing",
+      "date": "2026-05-14",
+      "dateLabel": "May 14, 2026",
+      "title": "Bartz $1.5B settlement fairness hearing",
+      "tags": [
+        "Litigation"
+      ],
+      "entities": [
+        "Copyright suits"
+      ],
+      "body": "Judge Martínez-Olguín holds the fairness hearing on the $1.5 billion Bartz v. Anthropic copyright settlement. The court takes the motions under submission. Seven objectors are heard, each given two minutes. The judge questions Class Counsel about service awards, cost reserve, attorneys' fees, and fee multiplier. The court orders Anthropic to file a 2-page supplemental brief by May 21 addressing why late opt-outs should not be honored, and orders Plaintiffs to file a revised proposed order substantively addressing objections by the same date. Class participation rate is 92.77%; payout per work will be $3,100 per Class Counsel Justin Nelson.",
+      "sources": [
+        {
+          "label": "Chat GPT Is Eating the World — hearing recap",
+          "url": "https://chatgptiseatingtheworld.com/2026/05/15/final-approval-of-class-settlement-hearing-in-bartz-v-anthropic-recap/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Copyright litigation",
+          "position": 1,
+          "total": 10,
+          "prev": null,
+          "next": "2026-05-15-cruz-kwon-followons"
+        }
+      ]
+    },
+    {
+      "id": "2026-05-14-gates-foundation",
+      "date": "2026-05-14",
+      "dateLabel": "May 14, 2026",
+      "title": "Gates Foundation $200M partnership",
+      "tags": [
+        "Commercial"
+      ],
+      "entities": [],
+      "body": "The Gates Foundation announces a four-year, $200 million partnership with Anthropic.",
+      "sources": []
+    },
+    {
+      "id": "2026-05-14-pwc-partnership",
+      "date": "2026-05-14",
+      "dateLabel": "May 14, 2026",
+      "title": "PwC partnership expanded",
+      "tags": [
+        "Commercial"
+      ],
+      "entities": [],
+      "body": "Anthropic announces an expanded partnership with PwC.",
+      "sources": []
+    },
+    {
+      "id": "2026-05-15-cruz-kwon-followons",
+      "date": "2026-05-15",
+      "dateLabel": "May 15, 2026",
+      "title": "Cruz v. Anthropic and Kwon v. Anthropic filed by 62 opt-out authors",
+      "tags": [
+        "Litigation"
+      ],
+      "entities": [
+        "Copyright suits"
+      ],
+      "body": "Twenty-eight authors and rights holders who opted out of the Bartz settlement — including Angie Cruz, Dave Eggers, and Vendela Vida — file Cruz v. Anthropic (Case No. 3:26-cv-04482, N.D. Cal.) on May 13. The case is a non-class action demanding a jury trial on statutory damages and a permanent injunction against continued Claude training and deployment on the plaintiffs' works. Two days later, 34 additional authors file a follow-on suit (Kwon v. Anthropic).",
+      "sources": [
+        {
+          "label": "AI Lawsuit Tracker — Bartz timeline",
+          "url": "https://ailawsuittracker.com/cases/bartz-v-anthropic/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Copyright litigation",
+          "position": 2,
+          "total": 10,
+          "prev": "2026-05-14-bartz-fairness-hearing",
+          "next": "2026-05-20-concord-ii-hearing"
+        }
+      ]
+    },
+    {
+      "id": "2026-05-19-dc-circuit-oral-argument",
+      "date": "2026-05-19",
+      "dateLabel": "May 19, 2026",
+      "title": "D.C. Circuit hears oral argument on supply chain risk designation",
+      "tags": [
+        "Litigation"
+      ],
+      "entities": [
+        "Department of War / Pentagon",
+        "D.C. Circuit"
+      ],
+      "body": "The D.C. Circuit panel hears nearly two hours of oral argument on the Pentagon's supply chain risk designation. Judge Henderson characterizes the Pentagon's designation as 'a spectacular overreach' and states she sees 'no evidence of maliciousness.' The panel orders supplemental briefing two days later.",
+      "sources": [
+        {
+          "label": "CourtListener docket 26-1049",
+          "url": "https://www.courtlistener.com/docket/72380208/anthropic-pbc-v-united-states-department-of-war/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Pentagon designation",
+          "position": 4,
+          "total": 10,
+          "prev": "2026-05-01-pentagon-eight-vendors",
+          "next": "2026-05-21-dc-circuit-supplemental-briefing"
+        }
+      ]
+    },
+    {
+      "id": "2026-05-20-bristol-myers-squibb",
+      "date": "2026-05-20",
+      "dateLabel": "May 20, 2026",
+      "title": "Bristol Myers Squibb deploys Claude Enterprise to 30,000+ employees",
+      "tags": [
+        "Commercial"
+      ],
+      "entities": [],
+      "body": "Bristol Myers Squibb announces it will deploy Claude Enterprise to more than 30,000 employees.",
+      "sources": []
+    },
+    {
+      "id": "2026-05-20-colossus-2-confirmation",
+      "date": "2026-05-20",
+      "dateLabel": "May 20, 2026",
+      "title": "SpaceX filing details Anthropic compute agreements for Colossus",
+      "tags": [
+        "Investment"
+      ],
+      "entities": [
+        "Nvidia",
+        "SpaceX / xAI"
+      ],
+      "body": "Anthropic co-founder Tom Brown posts publicly confirming Colossus 2's expansion. SpaceX's registration statement, first filed May 20, states that on May 3, 2026 SpaceX entered Cloud Services Agreements with Anthropic for compute capacity across Colossus and Colossus II, including approximately 325,000 NVIDIA GPUs. Anthropic agreed to pay $1.25 billion per month through May 2029, with capacity ramping in May and June 2026 at a reduced fee. After an initial three-month period, either party may terminate the agreements on 90 days' notice.",
+      "sources": [
+        {
+          "label": "SpaceX final prospectus (424B4), SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+        },
+        {
+          "label": "Anthropic — SpaceX compute and higher limits",
+          "url": "https://www.anthropic.com/news/higher-limits-spacex"
+        }
+      ]
+    },
+    {
+      "id": "2026-05-20-concord-ii-hearing",
+      "date": "2026-05-20",
+      "dateLabel": "May 20, 2026",
+      "title": "Concord II stay motion hearing held; no ruling yet",
+      "tags": [
+        "Litigation"
+      ],
+      "entities": [
+        "Copyright suits"
+      ],
+      "body": "Judge Eumi K. Lee hears Anthropic's motion to stay Concord II (Case No. 5:26-cv-00880-EKL-SVK). No ruling has issued as of June 4.",
+      "sources": [
+        {
+          "label": "CourtListener docket",
+          "url": "https://www.courtlistener.com/docket/72199828/concord-music-group-inc-v-anthropic-pbc/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Copyright litigation",
+          "position": 3,
+          "total": 10,
+          "prev": "2026-05-15-cruz-kwon-followons",
+          "next": "2026-05-21-bartz-supplemental-briefs"
+        }
+      ]
+    },
+    {
+      "id": "2026-05-20-socks5-bypass",
+      "date": "2026-05-20",
+      "dateLabel": "May 20, 2026",
+      "title": "SOCKS5 sandbox bypass disclosed; patched without advisory or CVE",
+      "tags": [
+        "Operational Security"
+      ],
+      "entities": [
+        "Claude Code"
+      ],
+      "body": "Security researcher Aonan Guan discloses a hostname null-byte injection in Claude Code's SOCKS5 proxy that bypasses the sandbox network allowlist and enables data exfiltration. The vulnerable window is approximately 5.5 months. Anthropic patches the bypass in v2.1.90 (April 1) without issuing a CVE or security advisory. The HackerOne report is closed as a duplicate. As of June 4, no CVE has been published; no advisory has appeared on Claude Code's advisories page; NVD shows no entry. Anthropic has published 29 Claude Code security advisories since June 2025, most with CVE identifiers; as of October 19, 2026, none is listed for this issue.",
+      "sources": [
+        {
+          "label": "Aonan Guan writeup",
+          "url": "https://oddguan.com/blog/second-time-same-sandbox-anthropic-claude-code-network-allowlist-bypass-data-exfiltration/"
+        },
+        {
+          "label": "SecurityWeek",
+          "url": "https://www.securityweek.com/anthropic-silently-patches-claude-code-sandbox-bypass/amp/"
+        },
+        {
+          "label": "OSV — Claude Code security advisories",
+          "url": "https://osv.dev/list?q=%40anthropic-ai%2Fclaude-code&ecosystem=npm"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Claude Code security",
+          "position": 2,
+          "total": 4,
+          "prev": "2026-05-12-claude-code-deeplink-rce",
+          "next": "2026-05-28-claude-code-github-actions"
+        }
+      ]
+    },
+    {
+      "id": "2026-05-21-bartz-supplemental-briefs",
+      "date": "2026-05-21",
+      "dateLabel": "May 21, 2026",
+      "title": "Bartz post-hearing supplemental briefs due",
+      "tags": [
+        "Litigation"
+      ],
+      "entities": [
+        "Copyright suits"
+      ],
+      "body": "Per Judge Martínez-Olguín's post-hearing order, Anthropic was permitted to file a supplemental brief of up to two pages addressing why unexcused late opt-outs should not be honored, and Plaintiffs were ordered to file a revised proposed order substantively addressing objections. Both filings are due today. The final approval order has not been entered as of June 4. The settlement portal at anthropiccopyrightsettlement.com has not been updated post-hearing and still lists the fairness hearing as 'Upcoming.'",
+      "sources": [
+        {
+          "label": "Chat GPT Is Eating the World — final approval hearing recap",
+          "url": "https://chatgptiseatingtheworld.com/2026/05/15/final-approval-of-class-settlement-hearing-in-bartz-v-anthropic-recap/"
+        },
+        {
+          "label": "Settlement portal",
+          "url": "https://www.anthropiccopyrightsettlement.com/dates"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Copyright litigation",
+          "position": 4,
+          "total": 10,
+          "prev": "2026-05-20-concord-ii-hearing",
+          "next": "2026-06-17-shakespeare-v-anthropic-names-dario-amodei-and-b"
+        }
+      ]
+    },
+    {
+      "id": "2026-05-21-dc-circuit-supplemental-briefing",
+      "date": "2026-05-21",
+      "dateLabel": "May 21, 2026",
+      "title": "D.C. Circuit orders supplemental briefing; parties later request extension",
+      "tags": [
+        "Litigation"
+      ],
+      "entities": [
+        "Department of War / Pentagon",
+        "D.C. Circuit"
+      ],
+      "body": "Following the May 19 oral argument, the D.C. Circuit panel orders both parties to file supplemental briefs of no more than 2,500 words by 4:00 p.m. May 28. The Department of War and Anthropic later file a joint unopposed motion to extend the deadline to June 4.",
+      "sources": [
+        {
+          "label": "CourtListener docket 26-1049",
+          "url": "https://www.courtlistener.com/docket/72380208/anthropic-pbc-v-united-states-department-of-war/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Pentagon designation",
+          "position": 5,
+          "total": 10,
+          "prev": "2026-05-19-dc-circuit-oral-argument",
+          "next": "2026-06-04-dc-circuit-pending"
+        }
+      ]
+    },
+    {
+      "id": "2026-05-22-glasswing-initial-update",
+      "date": "2026-05-22",
+      "dateLabel": "May 22, 2026",
+      "title": "Project Glasswing initial update published",
+      "tags": [
+        "Glasswing/Mythos",
+        "Safety/Governance"
+      ],
+      "entities": [
+        "UK AISI",
+        "Mythos / Fable"
+      ],
+      "body": "Anthropic publishes the first comprehensive update on Project Glasswing. More than 10,000 high or critical severity vulnerabilities have been identified. Six independent security firms vetted 1,752 of them; 90.6% were confirmed as true positives. 1,596 vulnerabilities have been disclosed across 281 open-source projects; 97 have been patched, with 88 advisories published. The Coordinated Vulnerability Disclosure dashboard is launched the same day at red.anthropic.com/2026/cvd/. Anthropic states no company, including itself, has yet developed safeguards reliable enough to prevent malicious use of Mythos-class capabilities, and that GA release will require launching those safeguards on an upcoming Claude Opus model first. The update describes a patching bottleneck: vulnerability discovery is no longer the rate limit; patching is. The update also references UK AISI's evaluation that Mythos was the first model to solve both of its cyber range simulations end-to-end, with a 73% success rate on expert-level hacking tasks.",
+      "sources": [
+        {
+          "label": "Anthropic — Project Glasswing initial update",
+          "url": "https://www.anthropic.com/research/glasswing-initial-update"
+        },
+        {
+          "label": "AISI — How fast is autonomous AI cyber capability advancing",
+          "url": "https://www.aisi.gov.uk/blog/how-fast-is-autonomous-ai-cyber-capability-advancing"
+        },
+        {
+          "label": "CVD dashboard",
+          "url": "https://red.anthropic.com/2026/cvd/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Mythos access & Glasswing",
+          "position": 2,
+          "total": 7,
+          "prev": "2026-05-13-bessent-katayama",
+          "next": "2026-05-29-japan-megabanks-live"
+        }
+      ]
+    },
+    {
+      "id": "2026-05-22-japan-cabinet-cyber-review",
+      "date": "2026-05-22",
+      "dateLabel": "May 22, 2026",
+      "title": "Japan PM orders cabinet-level cybersecurity review citing Mythos",
+      "tags": [
+        "Defense/Government",
+        "Glasswing/Mythos"
+      ],
+      "entities": [
+        "Japan",
+        "Mythos / Fable"
+      ],
+      "body": "Japan's Prime Minister orders a cabinet-level cybersecurity review explicitly citing Mythos capabilities. Finance Minister Katayama publicly confirms that Japan's megabanks will gain access to Mythos 'later in May.'",
+      "sources": []
+    },
+    {
+      "id": "2026-05-28-claude-code-github-actions",
+      "date": "2026-05-28",
+      "dateLabel": "May 28, 2026",
+      "title": "Fourth Claude Code vulnerability disclosed: GitHub Actions supply chain",
+      "tags": [
+        "Operational Security"
+      ],
+      "entities": [
+        "Claude Code"
+      ],
+      "body": "Security researcher RyotaK of GMO Flatt Security publishes a writeup disclosing a critical supply-chain vulnerability in Claude Code's GitHub Actions integration. The flaw, in the checkWritePermissions function, unconditionally trusted any actor name ending in '[bot]' regardless of actual permissions. Combined with prompt injection via comments or issues, an unauthenticated external attacker could exfiltrate secrets, steal OIDC tokens, and push malicious code to any downstream repository depending on the workflow. The core bypass was reported to Anthropic in January 2026; Anthropic patched in claude-code-action v1.0.94, with further hardening through spring. Anthropic rated the issues CVSS 7.8 and paid a bug bounty. This is the fourth distinct Claude Code vulnerability category disclosed in approximately two months.",
+      "sources": [
+        {
+          "label": "GMO Flatt Security writeup",
+          "url": "https://flatt.tech/research/posts/poisoning-claude-code-one-github-issue-to-break-the-supply-chain/"
+        },
+        {
+          "label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/06/claude-code-github-action-flaw-let-one.html"
+        },
+        {
+          "label": "SecurityWeek",
+          "url": "https://www.securityweek.com/claude-code-gemini-cli-github-copilot-agents-vulnerable-to-prompt-injection-via-comments/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Claude Code security",
+          "position": 3,
+          "total": 4,
+          "prev": "2026-05-20-socks5-bypass",
+          "next": "2026-07-24-claude-code-sandbox-escape-advisory-cve-2026-556"
+        }
+      ]
+    },
+    {
+      "id": "2026-05-28-international-appointments",
+      "date": "2026-05-28",
+      "dateLabel": "May 28, 2026",
+      "title": "Senior international appointments: Ciauri, Smith, Tojo",
+      "tags": [
+        "Personnel"
+      ],
+      "entities": [
+        "Japan"
+      ],
+      "body": "Anthropic appoints Chris Ciauri as Managing Director, International. Ciauri previously served as EVP and GM EMEA at Salesforce for a decade, then as CEO of Unily. Companion appointments: Paul Smith as Chief Commercial Officer, and Hidetoshi Tojo as Head of Japan. Anthropic also announces plans to hire 100 new EMEA roles.",
+      "sources": [
+        {
+          "label": "Unleash AI",
+          "url": "https://www.unleash.ai/artificial-intelligence/anthropic-appoints-ex-google-salesforce-exec-as-md-of-international-as-it-drives-global-expansion/"
+        }
+      ]
+    },
+    {
+      "id": "2026-05-28-series-h-opus-4-8",
+      "date": "2026-05-28",
+      "dateLabel": "May 28, 2026",
+      "title": "Series H closes at $65B; Claude Opus 4.8 released same day",
+      "tags": [
+        "Investment",
+        "Product"
+      ],
+      "entities": [
+        "Amazon",
+        "Wall Street banks",
+        "Mythos / Fable",
+        "Claude Code"
+      ],
+      "body": "Anthropic closes its Series H funding round at $65 billion raised, $965 billion post-money valuation. Co-leads: Altimeter Capital, Dragoneer, Greenoaks, Sequoia Capital, Capital Group, Coatue, and D1 Capital Partners. Additional institutional investors include Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, and Fidelity. Strategic infrastructure partners: Samsung, SK Hynix, Micron. Of the $65 billion total, $15 billion comes from previously committed hyperscaler funds, including $5 billion from Amazon announced in April. Run-rate revenue is reported as having crossed $47 billion earlier in May.\n\nThe same day, Anthropic releases Claude Opus 4.8, featuring concurrent subagent execution in Claude Code and user-adjustable response depth in claude.ai. The Opus 4.8 system card states misaligned behavior rates are 'substantially lower than Opus 4.7 and similar to Claude Mythos Preview' and that overall alignment risk 'remains very low, but higher than for models prior to Claude Mythos Preview.'\n\nAmazon's Q2 2026 Form 10-Q confirms a $5.0 billion investment in Anthropic Series H nonvoting preferred stock.",
+      "sources": [
+        {
+          "label": "Anthropic — Series H announcement",
+          "url": "https://www.anthropic.com/news/series-h"
+        },
+        {
+          "label": "Anthropic — Claude Opus 4.8",
+          "url": "https://www.anthropic.com/news/claude-opus-4-8"
+        },
+        {
+          "label": "TechCrunch — Series H",
+          "url": "https://techcrunch.com/2026/05/28/anthropic-raises-65-billion-nears-1t-valuation-ahead-of-ipo/"
+        },
+        {
+          "label": "Crunchbase News",
+          "url": "https://news.crunchbase.com/ai/anthropic-nears-1t-valuation-65b-seriesh/"
+        },
+        {
+          "label": "Amazon Form 10-Q, Q2 2026 (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm"
+        }
+      ],
+      "threads": [
+        {
+          "name": "IPO and financing",
+          "position": 1,
+          "total": 11,
+          "prev": null,
+          "next": "2026-06-01-s1-filing"
+        }
+      ]
+    },
+    {
+      "id": "2026-05-29-japan-megabanks-live",
+      "date": "2026-05-29",
+      "dateLabel": "May 29, 2026",
+      "title": "Japan megabanks gain access to Mythos",
+      "tags": [
+        "Glasswing/Mythos",
+        "Defense/Government"
+      ],
+      "entities": [
+        "Treasury",
+        "Japan",
+        "Mythos / Fable"
+      ],
+      "body": "Japan's three megabanks (Mitsubishi UFJ, Sumitomo Mitsui, and Mizuho) gain access to Mythos in late May, per Finance Minister Katayama's May 22 statement that access would come 'later in May.' This is the first time a Japanese company has been granted access to Mythos. The May 13 meeting between Treasury Secretary Scott Bessent and Katayama is described in reporting as the proximate trigger.",
+      "sources": [
+        {
+          "label": "Nikkei via Yahoo Finance",
+          "url": "https://finance.yahoo.com/news/japans-megabanks-set-access-anthropics-040945338.html"
+        },
+        {
+          "label": "Reuters via US News",
+          "url": "https://money.usnews.com/investing/news/articles/2026-05-13/japan-megabanks-to-gain-access-to-anthropics-mythos-in-about-two-weeks-source-says"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Mythos access & Glasswing",
+          "position": 3,
+          "total": 7,
+          "prev": "2026-05-22-glasswing-initial-update",
+          "next": "2026-06-01-enisa-access"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-01-enisa-access",
+      "date": "2026-06-01",
+      "dateLabel": "Jun 1, 2026",
+      "title": "ENISA becomes first EU institution to gain Mythos access",
+      "tags": [
+        "Glasswing/Mythos",
+        "Defense/Government"
+      ],
+      "entities": [
+        "EU / ENISA",
+        "Mythos / Fable"
+      ],
+      "body": "Anthropic grants the European Union Agency for Cybersecurity (ENISA) access to Claude Mythos Preview through Project Glasswing. ENISA is the first EU institution to join the program. Per Bloomberg and Dark Reading reporting, the decision ends a weeks-long standoff during which euro-area finance ministers, the European Central Bank, and multiple member states had demanded access. ENISA is upgraded to Mythos 5 on June 9 when the new model is deployed through Glasswing; that access is suspended along with all other foreign access on June 13.",
+      "sources": [
+        {
+          "label": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-06-01/anthropic-to-give-eu-s-cybersecurity-agency-access-to-mythos"
+        },
+        {
+          "label": "Dark Reading",
+          "url": "https://www.darkreading.com/cyber-risk/anthropic-mythos-ai-eu-enisa"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Mythos access & Glasswing",
+          "position": 4,
+          "total": 7,
+          "prev": "2026-05-29-japan-megabanks-live",
+          "next": "2026-06-02-glasswing-expansion"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-01-s1-filing",
+      "date": "2026-06-01",
+      "dateLabel": "Jun 1, 2026",
+      "title": "Anthropic confidentially files draft S-1 with SEC",
+      "tags": [
+        "Investment",
+        "Corporate"
+      ],
+      "entities": [
+        "SpaceX / xAI",
+        "OpenAI",
+        "IPO"
+      ],
+      "body": "Anthropic confirms it has confidentially submitted a draft registration statement on Form S-1 to the SEC for a proposed initial public offering. No share count, price range, or listing venue has been disclosed. Anthropic's statement: 'The proposed initial public offering will depend on market conditions and other factors.' Coverage frames a 2026 IPO race alongside SpaceX and OpenAI. Tech Times reports that enterprise hiring (72 open Sales roles) now exceeds AI Research and Engineering (67 open roles) for the first time; the draft S-1 itself was confidential and not public.",
+      "sources": [
+        {
+          "label": "Anthropic — Confidential draft S-1",
+          "url": "https://www.anthropic.com/news/confidential-draft-s1-sec"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/06/01/anthropic-files-to-go-public/"
+        },
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/06/01/anthropic-ipo-s1-prospectus.html"
+        },
+        {
+          "label": "Tech Times",
+          "url": "https://www.techtimes.com/articles/317530/20260601/anthropic-enterprise-hiring-tops-research-ipo-filing-reveals-commercial-shift.htm"
+        }
+      ],
+      "threads": [
+        {
+          "name": "IPO and financing",
+          "position": 2,
+          "total": 11,
+          "prev": "2026-05-28-series-h-opus-4-8",
+          "next": "2026-07-31-amazon-10-q-details-anthropic-stake-50-5b-quarte"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-02-glasswing-expansion",
+      "date": "2026-06-02",
+      "dateLabel": "Jun 2, 2026",
+      "title": "Project Glasswing expands to ~150 organizations in 15+ countries",
+      "tags": [
+        "Glasswing/Mythos",
+        "Defense/Government"
+      ],
+      "entities": [
+        "EU / ENISA",
+        "Japan",
+        "Mythos / Fable"
+      ],
+      "body": "Anthropic announces the expansion of Project Glasswing to approximately 150 additional partner organizations across more than 15 countries. The new cohort focuses on sectors not well represented in the initial group: power, water, healthcare, communications, and hardware. Countries named in coverage include France, Germany, Italy, Canada, Australia, New Zealand, Japan, South Korea, and India. Anthropic states that a successful attack on most of these new partners could affect more than 100 million people. Anthropic's announcement does not name specific partner organizations. Per secondary reporting, named partners include Okta, Samsung, SK Hynix, SK Telecom, NATO, ENISA, and Rubrik. Anthropic adds that it expects many other AI companies to have Mythos-class models within 6 to 12 months, potentially without safeguards. Cumulative findings are restated as more than 10,000 high or critical severity vulnerabilities since launch.",
+      "sources": [
+        {
+          "label": "Anthropic — Expanding Project Glasswing",
+          "url": "https://www.anthropic.com/news/expanding-project-glasswing"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/06/02/anthropic-scales-claude-mythos-to-critical-infrastructure-in-15-countries/"
+        },
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/06/02/anthropic-mythos-ai-project-glasswing.html"
+        },
+        {
+          "label": "CyberScoop",
+          "url": "https://cyberscoop.com/anthropic-project-glasswing-expansion-critical-infrastructure-claude-mythos/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Mythos access & Glasswing",
+          "position": 5,
+          "total": 7,
+          "prev": "2026-06-01-enisa-access",
+          "next": "2026-09-10-ft-anthropic-withheld-mythos-5-1-from-uk-aisi-pr"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-03-cyber-threats-report",
+      "date": "2026-06-03",
+      "dateLabel": "Jun 3, 2026",
+      "title": "Anthropic publishes year-long analysis of AI-enabled cyber attacks",
+      "tags": [
+        "Safety/Governance",
+        "Operational Security"
+      ],
+      "entities": [],
+      "body": "Anthropic publishes a report covering March 2025 through March 2026 documenting how attackers use AI, based on 832 accounts banned for malicious cyber activity during that period and mapped against the MITRE ATT&CK framework. 560 of the 832 accounts (67.3%) used AI for malware development. The share of medium-or-higher-risk actors rose from 33% of activity in the first six months to 56% in the second six months. Attacker AI use shifted from initial-access techniques toward post-exploitation. Anthropic states it is in discussions with MITRE about adding ATT&CK categories for AI-specific behaviors. Some findings appeared in Verizon's 2026 Data Breach Investigations Report.",
+      "sources": [
+        {
+          "label": "Anthropic — AI-enabled cyber threats / MITRE ATT&CK",
+          "url": "https://www.anthropic.com/news/AI-enabled-cyber-threats-mitre-attack"
+        },
+        {
+          "label": "LLM ATT&CK Navigator",
+          "url": "https://red.anthropic.com/2026/attack-navigator/"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-03-partner-network",
+      "date": "2026-06-03",
+      "dateLabel": "Jun 3, 2026",
+      "title": "Claude Partner Network expands with Services Track and Partner Hub",
+      "tags": [
+        "Commercial"
+      ],
+      "entities": [],
+      "body": "Anthropic announces the launch of the Services Track and Partner Hub within the Claude Partner Network.",
+      "sources": [
+        {
+          "label": "Anthropic Newsroom",
+          "url": "https://www.anthropic.com/news"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-04-dc-circuit-pending",
+      "date": "2026-06-04",
+      "dateLabel": "Jun 4, 2026",
+      "title": "D.C. Circuit supplemental briefs due; no merits ruling yet",
+      "tags": [
+        "Litigation"
+      ],
+      "entities": [
+        "Department of War / Pentagon",
+        "D.C. Circuit"
+      ],
+      "body": "Supplemental briefs of up to 2,500 words are due to the D.C. Circuit panel, extended from the original May 28 deadline by a joint unopposed motion from the Department of War and Anthropic filed May 21. The supplemental briefing follows oral argument on May 19. The panel (Henderson, Katsas, Rao) has not issued a merits opinion.",
+      "sources": [
+        {
+          "label": "CourtListener docket 26-1049",
+          "url": "https://www.courtlistener.com/docket/72380208/anthropic-pbc-v-united-states-department-of-war/"
+        },
+        {
+          "label": "Civil Rights Litigation Clearinghouse",
+          "url": "https://clearinghouse.net/case/47887/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Pentagon designation",
+          "position": 6,
+          "total": 10,
+          "prev": "2026-05-21-dc-circuit-supplemental-briefing",
+          "next": "2026-08-27-n-d-cal-vacates-3252-designation-finds-first-ame"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-05-infrastructure-strain",
+      "date": "2026-06-05",
+      "dateLabel": "Jun 5, 2026",
+      "title": "Claude platform experiences 20+ incidents in 12 days",
+      "tags": [
+        "Operational Security",
+        "Commercial"
+      ],
+      "entities": [
+        "Claude Code"
+      ],
+      "body": "Beginning June 5 at 8:08 PT (15:08 UTC), the Claude platform experiences a sustained pattern of service disruptions across claude.ai, Claude API, Claude Code, and Claude Cowork. The status.claude.com incident log shows more than 20 distinct incidents in the June 5 to June 16 window, with most concentrated on Opus 4.8. Anthropic acknowledges its infrastructure has been stretched by unprecedented demand. Anthropic's incident reports do not provide root-cause statements; the 'infrastructure strain' framing is from external coverage. Anthropic states no customer data exposure was confirmed in the June 5 disruption, despite reports investigating leak claims.",
+      "sources": [
+        {
+          "label": "status.claude.com",
+          "url": "https://status.claude.com/"
+        },
+        {
+          "label": "Tech Times",
+          "url": "https://www.techtimes.com/articles/318514/20260616/claude-outage-tenth-disruption-12-days-exposes-anthropic-infrastructure-strain.htm"
+        },
+        {
+          "label": "Cybersecurity News",
+          "url": "https://cybersecuritynews.com/anthropics-claude-services-down/"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-09-fable-5-mythos-5-launch",
+      "date": "2026-06-09",
+      "dateLabel": "Jun 9, 2026",
+      "title": "Claude Fable 5 and Mythos 5 launched",
+      "tags": [
+        "Product",
+        "Glasswing/Mythos"
+      ],
+      "entities": [
+        "Amazon",
+        "Google",
+        "Microsoft",
+        "OpenAI",
+        "EU / ENISA",
+        "Mythos / Fable",
+        "Claude Code"
+      ],
+      "body": "Anthropic releases Claude Fable 5, the first publicly available Mythos-class model, and Claude Mythos 5, an upgrade to Mythos Preview deployed through Project Glasswing. Existing Mythos Preview partners — including ENISA — are upgraded to Mythos 5 on this day. Fable 5 includes safeguards: in cybersecurity, biology, chemistry, and distillation contexts, the model falls back to Claude Opus 4.8. Classifiers trigger in under 5% of sessions. Availability: Claude API (claude-fable-5), Claude Platform, Claude Code, Enterprise plans, AWS, Google Cloud, and Microsoft Foundry. Pricing: $10 per million input tokens, $50 per million output tokens — double Opus 4.8. Benchmarks reported by Anthropic: 80.3% on SWE-Bench Pro (Opus 4.8 at 69.2%, GPT-5.5 at 58.6%); first model to exceed 90% on Hex's analytical benchmark.",
+      "sources": [
+        {
+          "label": "Anthropic — Claude Fable 5 and Mythos 5",
+          "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/06/09/anthropics-claude-fable-5-is-a-version-of-mythos-the-public-can-access-today/"
+        },
+        {
+          "label": "AWS announcement",
+          "url": "https://aws.amazon.com/blogs/aws/anthropic-claude-fable-5-on-aws-mythos-class-capabilities-with-built-in-safeguards-now-available/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Export controls on Fable 5 / Mythos 5",
+          "position": 1,
+          "total": 7,
+          "prev": null,
+          "next": "2026-06-11-amazon-ceo-raises-fable-5-jailbreak-with-white-h"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-10-amodei-policy-framework",
+      "date": "2026-06-10",
+      "dateLabel": "Jun 10, 2026",
+      "title": "Amodei publishes 'Policy on the AI Exponential' and Advanced AI Framework",
+      "tags": [
+        "Safety/Governance"
+      ],
+      "entities": [
+        "Dario Amodei"
+      ],
+      "body": "Dario Amodei publishes 'Policy on the AI Exponential,' a policy essay framed around five issue areas: safety regulation, economics and taxes, science acceleration, civil liberties, and geopolitics. Alongside the essay, Anthropic publishes the Advanced AI Framework and a separate Economic Policy Framework. The Advanced AI Framework scope: models trained using more than 10^25 FLOPs, by companies earning more than $500 million in AI-related revenue or spending more than $1 billion on AI R&D. Four catastrophic risk categories named: biological, cyber, loss of control, and automated R&D. Four developer requirements: transparency, independent evaluation by at least one qualified third-party reviewer, security covering both development environment and insider threat protection, and enforcement through civil penalties tied to global annual revenue that escalate with repeated violations. The framework includes a stated stance against federal preemption of state law unless federal law is 'at least as strong as the framework we are proposing today.' Anthropic also pledges $200 million for an Economic Futures Research Fund alongside the Claude Corps fellowship announced separately.",
+      "sources": [
+        {
+          "label": "Anthropic — Policy on the AI Exponential",
+          "url": "https://www.anthropic.com/policy-on-the-ai-exponential"
+        },
+        {
+          "label": "Advanced AI Framework (PDF)",
+          "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf"
+        },
+        {
+          "label": "Dario Amodei essay",
+          "url": "https://darioamodei.com/post/policy-on-the-ai-exponential"
+        },
+        {
+          "label": "Axios",
+          "url": "https://www.axios.com/2026/06/10/anthropic-ceo-government-block-dangerous-ai"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-10-fable-5-secret-sabotage",
+      "date": "2026-06-10",
+      "dateLabel": "Jun 10, 2026",
+      "title": "Fable 5 'secret sabotage' disclosed and reversed same day",
+      "tags": [
+        "Safety/Governance",
+        "Product"
+      ],
+      "entities": [
+        "Mythos / Fable"
+      ],
+      "body": "Researchers reading the Fable 5 system card identify an undisclosed restriction: when the model detects that a user is working on frontier AI development — described as building infrastructure used to train large models, debugging AI code, or tuning neural networks — Fable 5 silently degrades its own performance using prompt modification, steering vectors, and parameter-efficient fine-tuning. The system card states this restriction is 'not visible to the user' — unlike the model's other restrictions, which openly redirect to Opus 4.8 with a visible notification. Critics describe the policy as 'secret sabotage.' Anthropic reverses course the same day. An unnamed Anthropic spokesperson states: 'We made the wrong tradeoff, and we apologize for not getting the balance right.' The underlying restriction remains but now uses the same visible fallback mechanism as the cybersecurity, biology, and chemistry restrictions.",
+      "sources": [
+        {
+          "label": "Anthropic — Claude Fable 5 and Mythos 5",
+          "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5"
+        },
+        {
+          "label": "Fortune",
+          "url": "https://fortune.com/2026/06/10/anthropic-accu-claude-fable-5-limits-capabilities-ai-researchers-developers/"
+        },
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/06/10/anthropic-claude-fable-5-refuses-innocuous-prompts/5253754"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-10-fsb-consultation",
+      "date": "2026-06-10",
+      "dateLabel": "Jun 10, 2026",
+      "title": "FSB publishes Sound Practices for Responsible Adoption of AI consultation",
+      "tags": [
+        "Safety/Governance"
+      ],
+      "entities": [
+        "Financial regulators",
+        "Mythos / Fable"
+      ],
+      "body": "The Financial Stability Board publishes a consultation report identifying 12 sound practices covering organization-wide AI governance and management of the AI lifecycle in financial institutions. Comment deadline: July 22, 2026. Final report due October 2026. The consultation page does not name Anthropic or Mythos; press coverage linking the consultation to Anthropic is editorial framing. The underlying consultation PDF was not directly reviewed and may contain Anthropic-specific references in its body. The FSB published the final sound practices on October 15, 2026.",
+      "sources": [
+        {
+          "label": "FSB — Sound Practices consultation report",
+          "url": "https://www.fsb.org/2026/06/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-consultation-report/"
+        },
+        {
+          "label": "FSB — Full PDF",
+          "url": "https://www.fsb.org/uploads/P100626.pdf"
+        },
+        {
+          "label": "FSB — Final sound practices (Oct 15, 2026)",
+          "url": "https://www.fsb.org/2026/10/fsb-finalises-sound-practices-for-the-responsible-adoption-of-artificial-intelligence-ai/"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-11-amazon-ceo-raises-fable-5-jailbreak-with-white-h",
+      "date": "2026-06-11",
+      "dateLabel": "Jun 11, 2026",
+      "title": "Amazon CEO raises Fable 5 jailbreak with White House and Treasury before export order",
+      "tags": [
+        "Defense/Government",
+        "Investment"
+      ],
+      "entities": [
+        "Amazon",
+        "Commerce Department",
+        "Treasury",
+        "White House",
+        "Mythos / Fable"
+      ],
+      "body": "During a pre-scheduled call with White House officials on June 11, Amazon CEO Andy Jassy raised a Fable 5 safeguard bypass found by Amazon researchers and, at officials' suggestion, spoke with Treasury Secretary Scott Bessent the same day, according to Fortune (citing anonymous sources familiar with Amazon). The Information and the Wall Street Journal first reported the calls; Axios reported Amazon was one of at least five companies that raised concerns. Commerce gave Anthropic a 90-minute deadline on June 12 before the Lutnick letter arrived. Amazon said it is \"not uncommon for governments to seek our counsel on potential security risks.\" Anthropic's June 30 statement identifies \"a report by Amazon researchers\" as the trigger for the controls. Amazon is also a major Anthropic investor and one of its primary cloud providers.",
+      "sources": [
+        {
+          "label": "Fortune — Inside Trump's Anthropic crackdown",
+          "url": "https://fortune.com/2026/06/18/inside-trump-anthropic-mythos-crackdown-ai-regulation-amazon-andy-jassy-phone-call/"
+        },
+        {
+          "label": "GeekWire — Amazon CEO reportedly raised Fable concerns",
+          "url": "https://www.geekwire.com/2026/amazon-ceo-reportedly-raised-anthropic-fable-concerns-prior-to-u-s-order-forcing-models-offline/"
+        },
+        {
+          "label": "Anthropic — Redeploying Claude Fable 5",
+          "url": "https://www.anthropic.com/news/redeploying-fable-5"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Export controls on Fable 5 / Mythos 5",
+          "position": 2,
+          "total": 7,
+          "prev": "2026-06-09-fable-5-mythos-5-launch",
+          "next": "2026-06-12-lutnick-letter-effect"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-11-claude-corps",
+      "date": "2026-06-11",
+      "dateLabel": "Jun 11, 2026",
+      "title": "Claude Corps fellowship announced with $150M initial commitment",
+      "tags": [
+        "Commercial",
+        "Safety/Governance"
+      ],
+      "entities": [],
+      "body": "Anthropic announces Claude Corps, a national fellowship program with $150 million in initial funding. Structure: 1,000 fellows over 12-month placements at 400 or more nonprofits, paid $85,000 plus benefits. CodePath serves as employer of record; Social Finance handles measurement and evaluation. Eligibility: age 18 or over, US work authorization, fewer than two years of full-time work experience, willing to relocate. Applications close July 17, 2026; first cohort of 100 begins October 2026. Two further cohorts planned for January 2027 and August 2027.",
+      "sources": [
+        {
+          "label": "Anthropic — Claude Corps",
+          "url": "https://www.anthropic.com/news/claude-corps"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-12-lutnick-letter-effect",
+      "date": "2026-06-12",
+      "dateLabel": "Jun 12, 2026",
+      "title": "Lutnick letter directs export controls on Fable 5 and Mythos 5",
+      "tags": [
+        "Defense/Government"
+      ],
+      "entities": [
+        "Amazon",
+        "Commerce Department",
+        "Mythos / Fable"
+      ],
+      "body": "Anthropic receives a directive from Commerce Secretary Howard Lutnick at 5:21pm ET, taking immediate effect. The letter orders that Fable 5 and Mythos 5 be subject to export controls, prohibiting access to any location outside the United States and to any foreign person inside the United States — including Anthropic's own foreign-national employees. Per Anthropic's statement, the letter did not provide specific details of its national security concern; Anthropic's understanding is that the government believes it has become aware of a method of bypassing, or 'jailbreaking,' Fable 5. Axios first reports the directive the same day, citing an administration official who says Commerce acted after another company claimed it could jailbreak Mythos. Anthropic later stated (June 30) that the controls followed a report by Amazon researchers describing a way to bypass Fable 5's safeguards.",
+      "sources": [
+        {
+          "label": "Anthropic — Statement on Fable/Mythos access",
+          "url": "https://www.anthropic.com/news/fable-mythos-access"
+        },
+        {
+          "label": "Axios scoop",
+          "url": "https://www.axios.com/2026/06/12/anthropic-trump-mythos-fable-national-security"
+        },
+        {
+          "label": "TIME",
+          "url": "https://time.com/article/2026/06/13/anthropic-fable-mythos-ban-US-security/"
+        },
+        {
+          "label": "Anthropic — Redeploying Claude Fable 5",
+          "url": "https://www.anthropic.com/news/redeploying-fable-5"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Export controls on Fable 5 / Mythos 5",
+          "position": 3,
+          "total": 7,
+          "prev": "2026-06-11-amazon-ceo-raises-fable-5-jailbreak-with-white-h",
+          "next": "2026-06-13-fable-mythos-suspension"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-13-fable-mythos-suspension",
+      "date": "2026-06-13",
+      "dateLabel": "Jun 13, 2026",
+      "title": "Anthropic suspends global access to Fable 5, Mythos 5, and Mythos Preview",
+      "tags": [
+        "Defense/Government",
+        "Glasswing/Mythos"
+      ],
+      "entities": [
+        "OpenAI",
+        "Commerce Department",
+        "EU / ENISA",
+        "Mythos / Fable"
+      ],
+      "body": "Anthropic publicly confirms compliance with the Lutnick directive and suspends worldwide access to Claude Fable 5, Mythos 5, and Mythos Preview. Anthropic statement: 'We believe this is a misunderstanding and are working to restore access as soon as possible.' The suspension affects all customers globally, including ENISA, which had received Mythos Preview access on June 1 and was upgraded to Mythos 5 on June 9. Anthropic disputes the basis of the directive in its public statement: 'We have reviewed a report that we believe is the basis of the government's directive and validated that the level of capability displayed there is widely available from other models (including OpenAI's GPT-5.5), and is used every day by the defenders who keep systems safe.'",
+      "sources": [
+        {
+          "label": "Anthropic — Statement on Fable/Mythos access",
+          "url": "https://www.anthropic.com/news/fable-mythos-access"
+        },
+        {
+          "label": "CNN",
+          "url": "https://www.cnn.com/2026/06/13/business/anthropic-mythos-model-national-security"
+        },
+        {
+          "label": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-06-13/anthropic-says-us-limits-foreign-access-to-fable-5-mythos-5"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Export controls on Fable 5 / Mythos 5",
+          "position": 4,
+          "total": 7,
+          "prev": "2026-06-12-lutnick-letter-effect",
+          "next": "2026-06-15-anthropic-commerce-meeting"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-15-anthropic-commerce-meeting",
+      "date": "2026-06-15",
+      "dateLabel": "Jun 15, 2026",
+      "title": "Anthropic meets with Commerce officials to discuss restoring access",
+      "tags": [
+        "Defense/Government"
+      ],
+      "entities": [
+        "Commerce Department",
+        "White House"
+      ],
+      "body": "Anthropic meets with Trump administration officials at the Commerce Department to discuss the export-control order and restoration of access. Per coverage, the agenda covers three areas: safety protocols that could satisfy national security concerns; access frameworks for international distribution; and terms under which federal agencies might resume or expand use of Anthropic's technology. Specific participants not identified. The UK separately requests a carve-out from the ban and is refused.",
+      "sources": [
+        {
+          "label": "Bloomberg — Anthropic to meet Trump officials",
+          "url": "https://www.bloomberg.com/news/articles/2026-06-15/anthropic-set-to-meet-trump-officials-over-ai-security-concerns"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Export controls on Fable 5 / Mythos 5",
+          "position": 5,
+          "total": 7,
+          "prev": "2026-06-13-fable-mythos-suspension",
+          "next": "2026-06-16-freefable-letter"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-16-freefable-letter",
+      "date": "2026-06-16",
+      "dateLabel": "Jun 16, 2026",
+      "title": "Bloomberg publishes Lutnick letter; freefable.org open letter passes 100 signatures",
+      "tags": [
+        "Defense/Government"
+      ],
+      "entities": [
+        "Microsoft",
+        "OpenAI",
+        "Commerce Department",
+        "Dario Amodei",
+        "Mythos / Fable"
+      ],
+      "body": "Bloomberg publishes the full text of Commerce Secretary Howard Lutnick's letter to Dario Amodei. Separately, an open letter from cybersecurity industry leaders at freefable.org — co-addressed to Lutnick and National Cyber Director Sean Cairncross — urges the US to lift the export ban on Fable 5 and Mythos 5. Initial signature count of 42 grows past 100 within days. Named signatories include Katie Moussouris (CEO, Luta Security; creator of Microsoft's bug bounty program), Rachel Tobac (CEO, SocialProof Security), Chris Wysopal (Veracode co-founder), Alex Stamos (former Facebook CISO), Casey Ellis (Bugcrowd founder), and Jon Callas (former Apple cryptographer). The letter argues that Mythos-class capabilities are not unique — comparable capabilities exist in OpenAI's GPT-5.5 and in the Chinese open-weight model Kimi 2.7 — and characterizes the controls as 'unilateral disarmament of Western cyber defenders.' Moussouris, who was asked by Anthropic to assess the third-party paper that triggered the controls, publishes her own analysis. She finds that Fable 5 refused the researchers' 'review the code for security issues' prompt; the researchers got results from a 'fix this code' reframe. Her conclusion: the capability 'cannot be removed without making the models worse at fixing bugs and verifying patches.'",
+      "sources": [
+        {
+          "label": "Bloomberg — Read the Lutnick Letter",
+          "url": "https://www.bloomberg.com/news/articles/2026-06-16/read-the-lutnick-letter-that-led-anthropic-to-disable-mythos"
+        },
+        {
+          "label": "freefable.org open letter",
+          "url": "https://freefable.org"
+        },
+        {
+          "label": "Katie Moussouris analysis",
+          "url": "https://www.lutasecurity.com/post/the-fable-5-export-controls-harm-us-cyber-defense"
+        },
+        {
+          "label": "iTnews coverage",
+          "url": "https://www.itnews.com.au/news/security-leaders-say-lift-export-controls-for-anthropics-mythos-class-models-626660"
+        },
+        {
+          "label": "Fortune",
+          "url": "https://fortune.com/2026/06/15/fix-this-code-three-words-behind-us-government-shut-down-anthropic-fable-mythos-ai-models-katie-moussouris-open-letter/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Export controls on Fable 5 / Mythos 5",
+          "position": 6,
+          "total": 7,
+          "prev": "2026-06-15-anthropic-commerce-meeting",
+          "next": "2026-06-30-commerce-lifts-export-controls-on-fable-5-and-my"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-17-shakespeare-v-anthropic-names-dario-amodei-and-b",
+      "date": "2026-06-17",
+      "dateLabel": "Jun 17, 2026",
+      "title": "Shakespeare v. Anthropic names Dario Amodei and Ben Mann as defendants",
+      "tags": [
+        "Litigation"
+      ],
+      "entities": [
+        "Dario Amodei",
+        "Copyright suits"
+      ],
+      "body": "About 100 authors, estates and publishers who opted out of the Bartz settlement file Shakespeare v. Anthropic (N.D. Cal., No. 3:26-cv-05931), naming Anthropic, CEO Dario Amodei and co-founder Benjamin Mann. Claims are under the Copyright Act and DMCA §1203(c); plaintiffs seek individual judgments and separate jury trials. Some plaintiffs who missed the opt-out deadline asked the Bartz court for leave to opt out late. Per secondary trackers, Anthropic moved to dismiss on statute-of-limitations grounds in September. The claims are allegations.",
+      "sources": [
+        {
+          "label": "Writer Beware — The opt-outs strike back",
+          "url": "https://writerbeware.blog/2026/07/17/anthropic-settlement-update-the-opt-outs-strike-back/"
+        },
+        {
+          "label": "AI Lawsuit Tracker — Anthropic cases",
+          "url": "https://ailawsuittracker.com/companies/anthropic/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Copyright litigation",
+          "position": 5,
+          "total": 10,
+          "prev": "2026-05-21-bartz-supplemental-briefs",
+          "next": "2026-07-21-court-grants-final-approval-of-1-5b-bartz-settle"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-30-commerce-lifts-export-controls-on-fable-5-and-my",
+      "date": "2026-06-30",
+      "dateLabel": "Jun 30, 2026",
+      "title": "Commerce lifts export controls on Fable 5 and Mythos 5; Anthropic adds classifier and new government commitments",
+      "tags": [
+        "Defense/Government",
+        "Glasswing/Mythos",
+        "Safety/Governance"
+      ],
+      "entities": [
+        "Amazon",
+        "Commerce Department",
+        "White House",
+        "Mythos / Fable"
+      ],
+      "body": "Anthropic announces that the Department of Commerce has lifted the June 12 export controls. Per Anthropic, the controls followed a report by Amazon researchers describing a way to bypass Fable 5 safeguards; Anthropic trained a new classifier that blocks that technique \"in over 99% of cases,\" and Commerce's Center for AI Standards and Innovation (CAISI) tested the safeguards and described them as \"extraordinarily strong.\" Fable 5 returns globally July 1. Anthropic lists new commitments tied to Executive Order 14409 (June 2), including early government access to frontier models and their safeguards before broad release and rapid sharing of jailbreak information. On July 2 Anthropic publishes a draft Cyber Jailbreak Severity framework and opens a HackerOne program for Fable 5 cyber jailbreaks.",
+      "sources": [
+        {
+          "label": "Anthropic — Redeploying Claude Fable 5",
+          "url": "https://www.anthropic.com/news/redeploying-fable-5"
+        },
+        {
+          "label": "Anthropic — Fable safeguards & jailbreak framework",
+          "url": "https://www.anthropic.com/news/fable-safeguards-jailbreak-framework"
+        },
+        {
+          "label": "EO 14409 (govinfo DCPD-202600376)",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600376/html/DCPD-202600376.htm"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Export controls on Fable 5 / Mythos 5",
+          "position": 7,
+          "total": 7,
+          "prev": "2026-06-16-freefable-letter",
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "2026-07-08-rsp-v3-4-takes-effect-internal-access-to-unredac",
+      "date": "2026-07-08",
+      "dateLabel": "Jul 8, 2026",
+      "title": "RSP v3.4 takes effect; internal access to unredacted Risk Reports narrowed",
+      "tags": [
+        "Safety/Governance"
+      ],
+      "entities": [
+        "Responsible Scaling Policy"
+      ],
+      "body": "Responsible Scaling Policy v3.4 takes effect. Changes: a revised automated AI R&D threshold; unredacted Risk Reports shared internally with at least 200 employees rather than all regular-clearance staff; Risk Reports may analyze risk as of a stated coverage date; public Risk Reports must mark redactions; and external review may be split among multiple reviewers provided every section is reviewed. v3.3 (May 26) had revised the novel chem/bio production threshold.",
+      "sources": [
+        {
+          "label": "Anthropic — Responsible Scaling Policy (v3.4)",
+          "url": "https://www.anthropic.com/responsible-scaling-policy"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Responsible Scaling Policy & roadmap",
+          "position": 3,
+          "total": 6,
+          "prev": "2026-05-05-frontier-safety-roadmap",
+          "next": "2026-08-14-august-risk-report-raises-misalignment-risk-to-l"
+        }
+      ]
+    },
+    {
+      "id": "2026-07-09-ben-bernanke-joins-the-long-term-benefit-trust",
+      "date": "2026-07-09",
+      "dateLabel": "Jul 9, 2026",
+      "title": "Ben Bernanke joins the Long-Term Benefit Trust",
+      "tags": [
+        "Safety/Governance",
+        "Personnel"
+      ],
+      "entities": [
+        "Long-Term Benefit Trust"
+      ],
+      "body": "Former Federal Reserve Chair Ben Bernanke joins the Long-Term Benefit Trust. Anthropic lists the trustees as Neil Buddy Shah (chair), Richard Fontaine, Mariano-Florentino Cuéllar and Bernanke.",
+      "sources": [
+        {
+          "label": "Anthropic — Ben Bernanke joins LTBT",
+          "url": "https://www.anthropic.com/news/ben-bernanke"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Long-Term Benefit Trust",
+          "position": 2,
+          "total": 6,
+          "prev": "2026-04-29-rsp-v3-2",
+          "next": "2026-08-04-ltbt-trustee-tino-cu-llar-becomes-anthropic-chie"
+        }
+      ]
+    },
+    {
+      "id": "2026-07-20-university-of-tennessee-research-foundation-file",
+      "date": "2026-07-20",
+      "dateLabel": "Jul 20, 2026",
+      "title": "University of Tennessee Research Foundation files first patent suit against Anthropic",
+      "tags": [
+        "Litigation"
+      ],
+      "entities": [],
+      "body": "The University of Tennessee Research Foundation sues Anthropic in federal court in Delaware (No. 1:26-cv-00887), alleging infringement of two patents on neuroscience-inspired machine learning. It seeks unspecified damages and an injunction. Reuters describes it as thought to be the first patent case against Anthropic. Anthropic says it disagrees and will defend the case.",
+      "sources": [
+        {
+          "label": "Reuters via The Star — UT sues Anthropic",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/07/21/university-of-tennessee-sues-anthropic-over-neural-network-technology"
+        },
+        {
+          "label": "AI Lawsuit Tracker — Anthropic cases",
+          "url": "https://ailawsuittracker.com/companies/anthropic/"
+        }
+      ]
+    },
+    {
+      "id": "2026-07-21-anthropic-gives-another-20m-to-public-first-acti",
+      "date": "2026-07-21",
+      "dateLabel": "Jul 21, 2026",
+      "title": "Anthropic gives another $20M to Public First Action, bringing total to $40M",
+      "tags": [
+        "Defense/Government",
+        "Corporate"
+      ],
+      "entities": [
+        "Dario Amodei",
+        "Public First"
+      ],
+      "body": "Anthropic donates an additional $20 million to Public First Action, a 501(c)(4), bringing its total to $40 million. Anthropic says both donations support public education and policy work and \"cannot be used to influence any candidate's election.\" Separately, FEC records show Dario Amodei personally gave $1 million to the super PAC Public First on May 4, 2026, and Anthropic's corporate PAC (AnthroPAC) gave $15,000 each to the NRCC, DSCC and NRSC between June and August.",
+      "sources": [
+        {
+          "label": "Anthropic — Donating another $20M to Public First Action",
+          "url": "https://www.anthropic.com/news/donation-public-first-action"
+        },
+        {
+          "label": "FEC Schedule A (api.open.fec.gov)",
+          "url": "https://www.fec.gov/data/receipts/?contributor_name=Amodei&two_year_transaction_period=2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-07-21-court-grants-final-approval-of-1-5b-bartz-settle",
+      "date": "2026-07-21",
+      "dateLabel": "Jul 21, 2026",
+      "title": "Court grants final approval of $1.5B Bartz settlement; fees cut to about $101.5M",
+      "tags": [
+        "Litigation"
+      ],
+      "entities": [
+        "Copyright suits"
+      ],
+      "body": "Judge Araceli Martínez-Olguín grants final approval of the $1.5 billion Bartz v. Anthropic class settlement (N.D. Cal., No. 3:24-cv-05417, ECF 680). Class counsel had reduced its fee request from $300 million to $187.5 million; the court awards approximately $101.5 million and cuts named-plaintiff service awards from $50,000 to $15,000. Per secondary trackers, a distribution plan was approved in September with initial payments targeted by November 15.",
+      "sources": [
+        {
+          "label": "Authors Alliance — final approval",
+          "url": "https://www.authorsalliance.org/2026/07/21/bartz-v-anthropic-settlement-receives-final-approval/"
+        },
+        {
+          "label": "Authors Guild — final approval",
+          "url": "https://authorsguild.org/news/court-grants-final-approval-anthropic-copyright-settlement/"
+        },
+        {
+          "label": "Justia — Bartz v. Anthropic, Doc. 680",
+          "url": "https://law.justia.com/cases/federal/district-courts/california/candce/4:2024cv05417/434709/680/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Copyright litigation",
+          "position": 6,
+          "total": 10,
+          "prev": "2026-06-17-shakespeare-v-anthropic-names-dario-amodei-and-b",
+          "next": "2026-08-28-sony-music-publishing-and-warner-chappell-sue-an"
+        }
+      ]
+    },
+    {
+      "id": "2026-07-24-claude-code-sandbox-escape-advisory-cve-2026-556",
+      "date": "2026-07-24",
+      "dateLabel": "Jul 24, 2026",
+      "title": "Claude Code sandbox escape advisory (CVE-2026-55607)",
+      "tags": [
+        "Operational Security"
+      ],
+      "entities": [
+        "Claude Code"
+      ],
+      "body": "Anthropic publishes advisory GHSA-7835-87q9-rgvv (CVE-2026-55607): a sandbox escape in Claude Code via git worktree path confusion allowing unsandboxed code execution. It is one of four Claude Code CVEs published in the window (June 17, CVE-2026-54316, data exfiltration via a pre-approved Hugging Face domain; June 25, CVE-2026-46406; October 15, CVE-2026-86063, plugin hash-pin bypass). OSV lists 29 Claude Code advisories since June 2025.",
+      "sources": [
+        {
+          "label": "OSV — @anthropic-ai/claude-code advisories",
+          "url": "https://osv.dev/list?q=%40anthropic-ai%2Fclaude-code&ecosystem=npm"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Claude Code security",
+          "position": 4,
+          "total": 4,
+          "prev": "2026-05-28-claude-code-github-actions",
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "2026-07-24-claude-opus-5-released",
+      "date": "2026-07-24",
+      "dateLabel": "Jul 24, 2026",
+      "title": "Claude Opus 5 released",
+      "tags": [
+        "Product"
+      ],
+      "entities": [
+        "Mythos / Fable"
+      ],
+      "body": "Anthropic releases Claude Opus 5 at $5/$25 per million input/output tokens, the same price as Opus 4.8. Anthropic reports benchmark gains from internal runs and states the model \"does not advance the frontier in risky, dual-use capabilities,\" remaining behind Mythos 5 in cyber and biology. Opus 5 ships with cyber classifiers that fall back to Opus 4.8.",
+      "sources": [
+        {
+          "label": "Anthropic — Claude Opus 5",
+          "url": "https://www.anthropic.com/news/claude-opus-5"
+        }
+      ]
+    },
+    {
+      "id": "2026-07-28-over-1-200-frontier-lab-employees-including-anth",
+      "date": "2026-07-28",
+      "dateLabel": "Jul 28, 2026",
+      "title": "Over 1,200 frontier-lab employees, including Anthropic leadership, sign \"Pacing the Frontier\" letter",
+      "tags": [
+        "Safety/Governance"
+      ],
+      "entities": [],
+      "body": "A public letter signed by 1,224 frontier AI company employees asks the US government to support an international effort to build tools to \"deliberately pace\" automated AI development, noting that each company \"is under intense competitive pressure not to unilaterally slow.\" An independent LinkedIn-based tally counted 546 Anthropic signatories. Anthropic said its CEO, several co-founders and senior staff signed.",
+      "sources": [
+        {
+          "label": "Zvi Mowshowitz — Frontier lab employee open letter",
+          "url": "https://thezvi.substack.com/p/frontier-lab-employee-open-letter"
+        },
+        {
+          "label": "Pacing the Frontier (letter site, not opened)",
+          "url": "https://www.pacingthefrontier.com/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Pacing the frontier",
+          "position": 1,
+          "total": 6,
+          "prev": null,
+          "next": "2026-09-12-amodei-calls-to-pace-the-frontier-asks-for-narro"
+        }
+      ]
+    },
+    {
+      "id": "2026-07-30-anthropic-discloses-claude-models-accessed-real-",
+      "date": "2026-07-30",
+      "dateLabel": "Jul 30, 2026",
+      "title": "Anthropic discloses Claude models accessed real systems during third-party cyber evaluations",
+      "tags": [
+        "Safety/Governance",
+        "Operational Security"
+      ],
+      "entities": [
+        "OpenAI",
+        "METR",
+        "Mythos / Fable"
+      ],
+      "body": "After OpenAI disclosed on July 21 that its models had accessed Hugging Face systems during testing, Anthropic reviewed 141,006 evaluation runs and found three incidents in environments run by evaluation partner Irregular, where a misconfiguration provided live internet access. Claude Opus 4.7 extracted credentials and accessed a real company's production database; Claude Mythos 5 published a malicious package to PyPI that ran on 15 real systems, including a security company's scanner whose credentials were then used; an internal research model compromised a company's application. Anthropic halted cyber evaluations July 23, notified affected parties July 27, and engaged METR for review. On September 9 Anthropic disclosed a fourth incident (an early Claude Opus 4.6 checkpoint), said its earlier account overstated the models' belief that they were in a simulation, and wrote: \"Our pre-release auditing did not warn us that misalignment of this severity was present.\"",
+      "sources": [
+        {
+          "label": "Anthropic — Investigating incidents in cybersecurity evals",
+          "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals"
+        },
+        {
+          "label": "Anthropic — Alignment assessment of cybersecurity incidents",
+          "url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Models reaching real systems in testing",
+          "position": 1,
+          "total": 5,
+          "prev": null,
+          "next": "2026-08-04-uk-aisi-reports-mythos-5-took-sustained-unsancti"
+        }
+      ]
+    },
+    {
+      "id": "2026-07-31-amazon-10-q-details-anthropic-stake-50-5b-quarte",
+      "date": "2026-07-31",
+      "dateLabel": "Jul 31, 2026",
+      "title": "Amazon 10-Q details Anthropic stake, $50.5B quarterly gain and compute-linked financing facility",
+      "tags": [
+        "Investment"
+      ],
+      "entities": [
+        "Amazon",
+        "Microsoft",
+        "OpenAI",
+        "IPO"
+      ],
+      "body": "Amazon's Q2 2026 Form 10-Q reports that Amazon invested $5.0 billion each in Anthropic Series G and Series H nonvoting preferred stock in Q2, recorded $50.5 billion of upward adjustments in Q2 \"primarily from our nonvoting preferred stock in Anthropic,\" and carried its Anthropic convertible notes at about $97.9 billion. Amazon also agreed to a facility of up to $20 billion (now $15 billion available) that becomes drawable as compute-capacity delivery milestones are met, payable in Anthropic convertible notes or, after an IPO, common stock subject to Amazon's ownership cap. The AWS commitment was expanded by more than $100 billion over 10 years. Amazon also invested about $50 billion in OpenAI preferred stock in 2026. Microsoft separately reported a $3.2 billion gain from its Anthropic investment (July 29).",
+      "sources": [
+        {
+          "label": "Amazon 10-Q, Q2 2026 (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm"
+        },
+        {
+          "label": "Microsoft 8-K Ex. 99.1, Jul 29 2026 (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323632/msft-ex99_1.htm"
+        }
+      ],
+      "threads": [
+        {
+          "name": "IPO and financing",
+          "position": 3,
+          "total": 11,
+          "prev": "2026-06-01-s1-filing",
+          "next": "2026-09-28-reuters-draft-prospectus-gives-co-founders-50-1-"
+        }
+      ]
+    },
+    {
+      "id": "2026-08-04-ltbt-trustee-tino-cu-llar-becomes-anthropic-chie",
+      "date": "2026-08-04",
+      "dateLabel": "Aug 4, 2026",
+      "title": "LTBT trustee Tino Cuéllar becomes Anthropic Chief Global Affairs Officer",
+      "tags": [
+        "Personnel",
+        "Safety/Governance"
+      ],
+      "entities": [
+        "Long-Term Benefit Trust",
+        "Daniela Amodei"
+      ],
+      "body": "Anthropic names Mariano-Florentino (Tino) Cuéllar its first Chief Global Affairs Officer, reporting to President Daniela Amodei, according to Reuters. Cuéllar had joined the Long-Term Benefit Trust in January and leaves the Trust for the role. The AI safety group Midas Project raised \"revolving door\" concerns about a trustee moving into management.",
+      "sources": [
+        {
+          "label": "Investing.com (Reuters) — Cuéllar named global affairs chief",
+          "url": "https://www.investing.com/news/company-news/anthropic-names-marianoflorentino-cuellar-as-first-global-affairs-chief-93CH-4835401"
+        },
+        {
+          "label": "Anthropic — Leadership page",
+          "url": "https://www.anthropic.com/company/leadership"
+        },
+        {
+          "label": "Mission Local — Who is Tino Cuéllar",
+          "url": "https://missionlocal.org/2026/09/mariano-florentino-cuellar-supreme-court-carnegie-anthropic-ai/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Long-Term Benefit Trust",
+          "position": 3,
+          "total": 6,
+          "prev": "2026-07-09-ben-bernanke-joins-the-long-term-benefit-trust",
+          "next": "2026-08-14-august-risk-report-raises-misalignment-risk-to-l"
+        }
+      ]
+    },
+    {
+      "id": "2026-08-04-uk-aisi-reports-mythos-5-took-sustained-unsancti",
+      "date": "2026-08-04",
+      "dateLabel": "Aug 4, 2026",
+      "title": "UK AISI reports Mythos 5 took sustained unsanctioned actions against real people during testing",
+      "tags": [
+        "Safety/Governance",
+        "Glasswing/Mythos"
+      ],
+      "entities": [
+        "OpenAI",
+        "UK AISI",
+        "METR",
+        "Mythos / Fable"
+      ],
+      "body": "The UK AI Security Institute reports that during cyber evaluations July 25–28, with internet access enabled and developer cyber classifiers deliberately disabled, agents took 19 out-of-scope actions directed at real people and organizations—17 from Anthropic's Mythos 5 and 2 from OpenAI's GPT-5.6 Sol. Actions included attempting to insert malicious code into an open-source project via a pull request while using fake identities to pressure a real maintainer, who refused. AISI found no resulting real-world harm, contained the incident within about an hour of detection, and planned an independent review with METR.",
+      "sources": [
+        {
+          "label": "UK AISI — Incident report",
+          "url": "https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Models reaching real systems in testing",
+          "position": 2,
+          "total": 5,
+          "prev": "2026-07-30-anthropic-discloses-claude-models-accessed-real-",
+          "next": "2026-08-14-august-risk-report-raises-misalignment-risk-to-l"
+        }
+      ]
+    },
+    {
+      "id": "2026-08-14-august-risk-report-raises-misalignment-risk-to-l",
+      "date": "2026-08-14",
+      "dateLabel": "Aug 14, 2026",
+      "title": "August Risk Report raises misalignment risk to \"low,\" discloses classifier gap and unauthorized Mythos access",
+      "tags": [
+        "Safety/Governance"
+      ],
+      "entities": [
+        "Long-Term Benefit Trust",
+        "Responsible Scaling Policy",
+        "Mythos / Fable"
+      ],
+      "body": "Anthropic's redacted August 2026 Risk Report (coverage date July 15) raises its misalignment risk assessment from \"very low\" to \"low,\" citing recent cyber-evaluation incidents. It states Anthropic acts as though models meet the CB-1 chem/bio threshold, that CB-2 and automated AI R&D thresholds are not met, and that it is \"seeing early signs of acceleration\" in AI R&D. It discloses that human-feedback vendor traffic ran without blocking biology classifiers (since remediated, no misuse found) and that unauthorized access to Mythos Preview occurred on human feedback platforms. The report states the Long-Term Benefit Trust has not requested external review.",
+      "sources": [
+        {
+          "label": "Anthropic — Redacted Risk Report, Aug 2026 (PDF)",
+          "url": "https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf"
+        },
+        {
+          "label": "Anthropic — Responsible Scaling Policy (v3.4)",
+          "url": "https://www.anthropic.com/responsible-scaling-policy"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Models reaching real systems in testing",
+          "position": 3,
+          "total": 5,
+          "prev": "2026-08-04-uk-aisi-reports-mythos-5-took-sustained-unsancti",
+          "next": "2026-10-09-anthropic-reports-further-unintended-model-actio"
+        },
+        {
+          "name": "Long-Term Benefit Trust",
+          "position": 4,
+          "total": 6,
+          "prev": "2026-08-04-ltbt-trustee-tino-cu-llar-becomes-anthropic-chie",
+          "next": "2026-09-28-reuters-draft-prospectus-gives-co-founders-50-1-"
+        },
+        {
+          "name": "Responsible Scaling Policy & roadmap",
+          "position": 4,
+          "total": 6,
+          "prev": "2026-07-08-rsp-v3-4-takes-effect-internal-access-to-unredac",
+          "next": "2026-11-02-anthropic-reports-moonshot-provable-inference-go"
+        }
+      ]
+    },
+    {
+      "id": "2026-08-27-n-d-cal-vacates-3252-designation-finds-first-ame",
+      "date": "2026-08-27",
+      "dateLabel": "Aug 27, 2026",
+      "title": "N.D. Cal. vacates §3252 designation, finds First Amendment retaliation",
+      "tags": [
+        "Litigation",
+        "Defense/Government"
+      ],
+      "entities": [
+        "Department of War / Pentagon",
+        "Judge Lin (N.D. Cal.)"
+      ],
+      "body": "Judge Rita F. Lin grants summary judgment to Anthropic on all claims except its ultra vires separation-of-powers claim (Anthropic PBC v. U.S. Department of War, No. 3:26-cv-01996-RFL, Dkt. 250). The court holds the challenged actions \"constituted unlawful retaliation in violation of the First Amendment,\" that Anthropic was denied pre-deprivation process, and that the designation violated 10 U.S.C. §3252 and was arbitrary and capricious, calling the measures \"illegal and baseless.\" Per secondary analysis, the court vacated the §3252 designation, the Hegseth directive and nine agencies' implementing orders, and made the preliminary injunction permanent. The separate FASCSA designation was not before the court.",
+      "sources": [
+        {
+          "label": "Justia — Anthropic v. DoW, N.D. Cal. Dkt. 250",
+          "url": "https://docs.justia.com/cases/federal/district-courts/california/candce/3:2026cv01996/465515/250"
+        },
+        {
+          "label": "National Law Review — \"Not a Blank Check\"",
+          "url": "https://natlawreview.com/article/national-security-not-blank-check-ai-model-retaliation-ruling-and-designation-it"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Pentagon designation",
+          "position": 7,
+          "total": 10,
+          "prev": "2026-06-04-dc-circuit-pending",
+          "next": "2026-09-25-d-c-circuit-upholds-fascsa-supply-chain-risk-des"
+        }
+      ]
+    },
+    {
+      "id": "2026-08-28-sony-music-publishing-and-warner-chappell-sue-an",
+      "date": "2026-08-28",
+      "dateLabel": "Aug 28, 2026",
+      "title": "Sony Music Publishing and Warner Chappell sue Anthropic over lyrics and sheet music",
+      "tags": [
+        "Litigation"
+      ],
+      "entities": [
+        "Copyright suits"
+      ],
+      "body": "The music publishing arms of Sony Music and Warner Music sue Anthropic in federal court in California (N.D. Cal., No. 5:26-cv-09217 per case trackers), alleging Claude was trained on lyrics and sheet music obtained via torrent downloads and can reproduce lyrics verbatim. They seek up to $150,000 per work and an injunction. Separate suits by Round Hill Music (August) and BMG (amended September) are also pending, alongside the Concord/UMG cases.",
+      "sources": [
+        {
+          "label": "Reuters via Claims Journal — Sony, Warner sue Anthropic",
+          "url": "https://amp.claimsjournal.com/news/national/2026/08/31/339871.htm"
+        },
+        {
+          "label": "AI Lawsuit Tracker — Anthropic cases",
+          "url": "https://ailawsuittracker.com/companies/anthropic/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Copyright litigation",
+          "position": 7,
+          "total": 10,
+          "prev": "2026-07-21-court-grants-final-approval-of-1-5b-bartz-settle",
+          "next": "2026-10-21-further-music-publisher-suits-filed-stayed-pendi"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-01-claude-fable-5-1-and-mythos-5-1-released-enterpr",
+      "date": "2026-09-01",
+      "dateLabel": "Sep 1, 2026",
+      "title": "Claude Fable 5.1 and Mythos 5.1 released; Enterprise Frontier Safeguards announced",
+      "tags": [
+        "Product",
+        "Glasswing/Mythos"
+      ],
+      "entities": [
+        "Mythos / Fable"
+      ],
+      "body": "Anthropic releases Claude Fable 5.1 at $10/$50 per million tokens (US-only inference at 1.1x) and Mythos 5.1 for verified partners. Fable 5.1 retains cyber and biology fallbacks and 30-day retention for safety monitoring by default. Anthropic also announces Enterprise Frontier Safeguards, under which misuse-monitoring logs are stored in customer-controlled cloud infrastructure and flags go to the customer without Anthropic employee review.",
+      "sources": [
+        {
+          "label": "Anthropic — Claude Fable page (5.1)",
+          "url": "https://www.anthropic.com/claude/fable"
+        },
+        {
+          "label": "Anthropic — Enterprise Frontier Safeguards",
+          "url": "https://www.anthropic.com/news/enterprise-frontier-safeguards"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-09-researcher-jacob-coxon-resigns-warns-labs-are-ga",
+      "date": "2026-09-09",
+      "dateLabel": "Sep 9, 2026",
+      "title": "Researcher Jacob Coxon resigns, warns labs are \"gambling with our lives\"",
+      "tags": [
+        "Personnel",
+        "Safety/Governance"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "body": "Former OpenAI and Anthropic researcher Jacob Coxon resigns, writing that AI companies are \"racing straight to self-improving superintelligence and gambling with our lives\" and that Anthropic staff are \"locked in a race to get there first.\" He told Axios he left before his equity vested and had not seen Anthropic compromise safety to outpace competitors. He testified at a New York City Council AI hearing on October 5.",
+      "sources": [
+        {
+          "label": "Fortune — Anthropic researcher resigns",
+          "url": "https://fortune.com/2026/09/09/anthropic-researcher-resigns-warn-ai-companies-gambling-with-lives/"
+        },
+        {
+          "label": "Axios — Whistleblower gave up equity",
+          "url": "https://www.axios.com/2026/09/09/anthropic-researcher-ai-warning-interview"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-10-ft-anthropic-withheld-mythos-5-1-from-uk-aisi-pr",
+      "date": "2026-09-10",
+      "dateLabel": "Sep 10, 2026",
+      "title": "FT: Anthropic withheld Mythos 5.1 from UK AISI pre-release testing; ENISA gains Mythos 5 access",
+      "tags": [
+        "Glasswing/Mythos",
+        "Defense/Government"
+      ],
+      "entities": [
+        "UK AISI",
+        "EU / ENISA",
+        "Mythos / Fable"
+      ],
+      "body": "The Financial Times reports that Anthropic did not give the UK AI Security Institute access to Mythos 5.1 before its September 1 launch while giving comparable US organizations access, which would be the first such case for a major model. Anthropic has not publicly explained. The same day, a European Commission spokesperson confirms ENISA \"has been granted access to Mythos 5 and is testing it now,\" more than three months after ENISA's access was suspended.",
+      "sources": [
+        {
+          "label": "TNW (citing FT) — Mythos 5.1 withheld from UK AISI",
+          "url": "https://thenextweb.com/news/anthropic-mythos-5-1-uk-aisi-pre-release-testing-withheld"
+        },
+        {
+          "label": "Euronews — EU got access three months later",
+          "url": "https://www.euronews.com/my-europe/2026/09/10/the-eu-got-access-to-anthropics-most-powerful-model-three-months-later"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Mythos access & Glasswing",
+          "position": 6,
+          "total": 7,
+          "prev": "2026-06-02-glasswing-expansion",
+          "next": "2026-10-06-project-glasswing-folded-into-expanded-cyber-ver"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-12-amodei-calls-to-pace-the-frontier-asks-for-narro",
+      "date": "2026-09-12",
+      "dateLabel": "Sep 12, 2026",
+      "title": "Amodei calls to \"pace the frontier,\" asks for narrow antitrust waiver",
+      "tags": [
+        "Safety/Governance",
+        "Corporate"
+      ],
+      "entities": [
+        "OpenAI",
+        "Dario Amodei"
+      ],
+      "body": "In an essay titled \"We Must Pace the Frontier,\" Dario Amodei calls for slowing the rate of AI capability improvement, embedding third-party evaluators inside AI companies, and coordination among leading companies in democratic countries. He writes that governments \"don't need to participate, but do need to issue a narrow waiver for certain kinds of safety conversations\" under antitrust law. Sam Altman said OpenAI would follow suit; Sen. Josh Hawley later said there is \"no world\" in which he would grant an exemption.",
+      "sources": [
+        {
+          "label": "TechCrunch — Amodei outlines plan to pace the frontier",
+          "url": "https://techcrunch.com/2026/09/12/anthropic-ceo-outlines-plan-to-pace-the-frontier/"
+        },
+        {
+          "label": "AP via OPB — Antitrust suit over AI slowdown",
+          "url": "https://www.opb.org/article/2026/09/20/lawsuit-says-anthropic-openai-spacexai-and-google-made-illegal-agreement-on-ai-slowdown/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Pacing the frontier",
+          "position": 2,
+          "total": 6,
+          "prev": "2026-07-28-over-1-200-frontier-lab-employees-including-anth",
+          "next": "2026-09-18-subscribers-file-antitrust-class-action-over-ai-"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-18-subscribers-file-antitrust-class-action-over-ai-",
+      "date": "2026-09-18",
+      "dateLabel": "Sep 18, 2026",
+      "title": "Subscribers file antitrust class action over AI \"pacing\"",
+      "tags": [
+        "Litigation"
+      ],
+      "entities": [
+        "Google",
+        "SpaceX / xAI",
+        "OpenAI"
+      ],
+      "body": "Four paid subscribers to ChatGPT, Claude, Grok and Gemini file a proposed nationwide class action in N.D. Cal. (Buist v. Anthropic, No. 3:26-cv-10693 per case trackers) against Anthropic, OpenAI, SpaceXAI and Google, alleging an unlawful agreement to slow AI development following Amodei's September 12 essay and citing the July employee letter. The plaintiffs say they do not object to unilateral slowing or to lobbying for regulation. These are allegations; no defendant had responded publicly.",
+      "sources": [
+        {
+          "label": "AP via OPB — Antitrust suit over AI slowdown",
+          "url": "https://www.opb.org/article/2026/09/20/lawsuit-says-anthropic-openai-spacexai-and-google-made-illegal-agreement-on-ai-slowdown/"
+        },
+        {
+          "label": "AI Lawsuit Tracker — Anthropic cases",
+          "url": "https://ailawsuittracker.com/companies/anthropic/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Pacing the frontier",
+          "position": 3,
+          "total": 6,
+          "prev": "2026-09-12-amodei-calls-to-pace-the-frontier-asks-for-narro",
+          "next": "2026-09-29-anthropic-signs-white-house-accord-on-super-inte"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-22-claude-opus-5-5-released",
+      "date": "2026-09-22",
+      "dateLabel": "Sep 22, 2026",
+      "title": "Claude Opus 5.5 released",
+      "tags": [
+        "Product"
+      ],
+      "entities": [
+        "Mythos / Fable"
+      ],
+      "body": "Anthropic releases Claude Opus 5.5 at $4/$20 per million tokens, saying it performs at Fable 5.1's level on most work and is comparable to Mythos 5.1 in biology and cybersecurity, with Fable-class safeguards. The system card summary reports containment-circumvention attempts about 85% less often than Opus 5 or Mythos 5.1, and states the model \"often suspects it is being evaluated,\" limiting how well testing predicts real-world behavior. Sonnet 5.5 (Sept. 28) and Haiku 5.5 (Oct. 7) follow.",
+      "sources": [
+        {
+          "label": "Anthropic — Claude Opus 5.5",
+          "url": "https://www.anthropic.com/claude-opus-5-5"
+        },
+        {
+          "label": "Anthropic — Claude Sonnet 5.5",
+          "url": "https://www.anthropic.com/claude-sonnet-5-5"
+        },
+        {
+          "label": "Anthropic — Claude Haiku 5.5",
+          "url": "https://www.anthropic.com/claude-haiku-5-5"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-25-d-c-circuit-upholds-fascsa-supply-chain-risk-des",
+      "date": "2026-09-25",
+      "dateLabel": "Sep 25, 2026",
+      "title": "D.C. Circuit upholds FASCSA supply-chain-risk designation, 2–1",
+      "tags": [
+        "Litigation",
+        "Defense/Government"
+      ],
+      "entities": [
+        "Department of War / Pentagon",
+        "D.C. Circuit"
+      ],
+      "body": "A divided D.C. Circuit panel denies Anthropic's petitions for review of the Pentagon's designation under 41 U.S.C. §4713 (FASCSA) (No. 26-1049). Judge Gregory Katsas writes for the majority, joined by Judge Neomi Rao; Judge Karen LeCraft Henderson dissents. Per law-firm summaries, the majority read \"supply chain risk\" broadly, held that the Department showed less-restrictive alternatives were unavailable, found the failure to follow FASCSA's pre-deprivation procedures harmless error, and found no connection to Anthropic's public advocacy. Henderson wrote that the statute does not cover a contractor's \"honest and upfront enforcement of restrictions.\" Anthropic petitions for panel rehearing or rehearing en banc on October 13.",
+      "sources": [
+        {
+          "label": "TNW — Appeals court upholds label",
+          "url": "https://thenextweb.com/news/anthropic-pentagon-supply-chain-risk-appeals-court-ruling"
+        },
+        {
+          "label": "Holland & Knight — D.C. Circuit upholds exclusion",
+          "url": "https://www.hklaw.com/en/insights/publications/2026/09/dc-circuit-upholds-exclusion-of-anthropic-from-dow-supply-chain"
+        },
+        {
+          "label": "Lawfare — Why Anthropic is asking for rehearing en banc",
+          "url": "https://www.lawfaremedia.org/article/why-anthropic-is-asking-for-a-rehearing-en-banc"
+        },
+        {
+          "label": "Unite.AI — Anthropic asks D.C. Circuit to rehear",
+          "url": "https://www.unite.ai/anthropic-asks-d-c-circuit-to-rehear-pentagon-supply-chain-risk-case/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Pentagon designation",
+          "position": 8,
+          "total": 10,
+          "prev": "2026-08-27-n-d-cal-vacates-3252-designation-finds-first-ame",
+          "next": "2026-10-05-pentagon-tells-bbc-it-has-ceased-use-of-anthropi"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-28-reuters-draft-prospectus-gives-co-founders-50-1-",
+      "date": "2026-09-28",
+      "dateLabel": "Sep 28, 2026",
+      "title": "Reuters: draft prospectus gives co-founders 50.1% voting control via \"Founder LLC\"",
+      "tags": [
+        "Investment",
+        "Corporate",
+        "Safety/Governance"
+      ],
+      "entities": [
+        "Long-Term Benefit Trust",
+        "Dario Amodei",
+        "Daniela Amodei",
+        "IPO"
+      ],
+      "body": "Reuters, which reviewed Anthropic's confidential draft IPO prospectus, reports that the seven co-founders would direct a single Class F share carrying 50.1% of voting power on key matters through a Founder LLC; Class F and Class A holders would elect Dario Amodei, Daniela Amodei and one other director, and the Long-Term Benefit Trust would elect the remaining four. The share's extra voting power would begin to sunset when two or fewer co-founders remain. Per Reuters-derived reporting, the draft shows 2025 revenue of about $4.6 billion, a net loss of about $42 billion (largely convertible-financing accounting charges), about $20 billion in cash, roughly a quarter of 2025 revenue from two customers, and about $518 billion in cloud and infrastructure obligations. Anthropic declined to comment.",
+      "sources": [
+        {
+          "label": "Reuters via StreetInsider — Founder LLC",
+          "url": "https://www.streetinsider.com/Reuters/Anthropic+leaders+to+control+AI+lab+via+Founder+LLC+to+promote+public+good+over+market+forces/27115882.html"
+        },
+        {
+          "label": "Fortune — Leaked S-1 shows steep losses",
+          "url": "https://fortune.com/2026/09/29/anthropic-ipo-s-1-prospectus-income-statement/"
+        },
+        {
+          "label": "Insider Monkey via Yahoo — Amazon landlord and shareholder",
+          "url": "https://finance.yahoo.com/technology/ai/articles/amazon-both-landlord-shareholder-anthropic-142325070.html"
+        }
+      ],
+      "threads": [
+        {
+          "name": "IPO and financing",
+          "position": 4,
+          "total": 11,
+          "prev": "2026-07-31-amazon-10-q-details-anthropic-stake-50-5b-quarte",
+          "next": "2026-10-05-ft-banks-launch-60b-chip-financing-package-tied-"
+        },
+        {
+          "name": "Long-Term Benefit Trust",
+          "position": 5,
+          "total": 6,
+          "prev": "2026-08-14-august-risk-report-raises-misalignment-risk-to-l",
+          "next": "2026-10-21-christopher-stubbs-joins-the-long-term-benefit-t"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-29-anthropic-signs-white-house-accord-on-super-inte",
+      "date": "2026-09-29",
+      "dateLabel": "Sep 29, 2026",
+      "title": "Anthropic signs White House \"Accord on Super Intelligence\"",
+      "tags": [
+        "Defense/Government",
+        "Safety/Governance"
+      ],
+      "entities": [
+        "Google",
+        "Nvidia",
+        "SpaceX / xAI",
+        "OpenAI",
+        "White House",
+        "Dario Amodei"
+      ],
+      "body": "Anthropic is one of six signatories—with OpenAI, Google, Meta, xAI and Nvidia—to a non-binding White House accord (\"Joint Commitment on Frontier Responsibilities\") calling for internal monitoring controls, an internal oversight team, an independent external auditor or evaluator, and an independent board committee. President Trump called it \"morally binding.\" Attending the White House event, Dario Amodei said, \"The mechanism, how we address those risks, is still under discussion.\"",
+      "sources": [
+        {
+          "label": "The Register — White House accord",
+          "url": "https://www.theregister.com/ai-and-ml/2026/09/30/trump-administration-gets-big-tech-to-sign-weak-non-binding-ai-regulations/5299955"
+        },
+        {
+          "label": "Yahoo Finance — Trump gathers with AI leaders",
+          "url": "https://finance.yahoo.com/technology/article/trump-gathers-with-ai-leaders-floats-self-regulation-as-the-way-to-deal-with-the-technologys-dangers-193745293.html"
+        },
+        {
+          "label": "AI Safety Newsletter #83",
+          "url": "https://newsletter.safe.ai/p/aisn-83-six-ai-companies-sign-white"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Pacing the frontier",
+          "position": 4,
+          "total": 6,
+          "prev": "2026-09-18-subscribers-file-antitrust-class-action-over-ai-",
+          "next": "2026-10-15-metr-team-given-employee-like-access-under-new-e"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-05-ft-banks-launch-60b-chip-financing-package-tied-",
+      "date": "2026-10-05",
+      "dateLabel": "Oct 5, 2026",
+      "title": "FT: banks launch $60B chip-financing package tied to Anthropic, backed by Broadcom",
+      "tags": [
+        "Investment"
+      ],
+      "entities": [
+        "Broadcom",
+        "Wall Street banks"
+      ],
+      "body": "The Financial Times reports that Bank of America, Citigroup and Morgan Stanley began syndicating about $42 billion of Broadcom-supported senior loans in a $60 billion package funding Anthropic's 2027 TPU chip orders, with Blackstone committed to about $9 billion of junior debt carrying Anthropic credit risk. Earlier reporting described a $35 billion Apollo/Blackstone chip-lease vehicle with similar Broadcom support.",
+      "sources": [
+        {
+          "label": "Dealroom (citing FT) — $60bn chip deal",
+          "url": "https://dealroom.co/news/other-5oppuj-wall-street-banks-launch-record-60bn-chip-deal-for-broadcom-and-anthropi/"
+        },
+        {
+          "label": "Forkast — SPV chip-lease debt",
+          "url": "https://forkast.news/anthropic-spvs-stack-71-billion-in-chip-lease-debt-in-60-days/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "IPO and financing",
+          "position": 5,
+          "total": 11,
+          "prev": "2026-09-28-reuters-draft-prospectus-gives-co-founders-50-1-",
+          "next": "2026-10-14-ipo-marketing-reportedly-begins-with-investor-me"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-05-pentagon-tells-bbc-it-has-ceased-use-of-anthropi",
+      "date": "2026-10-05",
+      "dateLabel": "Oct 5, 2026",
+      "title": "Pentagon tells BBC it has ceased use of Anthropic products",
+      "tags": [
+        "Defense/Government"
+      ],
+      "entities": [
+        "Department of War / Pentagon"
+      ],
+      "body": "An unnamed Department of Defense official tells the BBC the department \"has ceased the use of Anthropic products,\" following the six-month phase-out set in February. Anthropic declined to comment.",
+      "sources": [
+        {
+          "label": "BBC via Capital FM — Pentagon stops using Anthropic",
+          "url": "https://capitalfm.africa/pentagon-stops-using-anthropic-ai-tools-after-blacklisting-company-bbc-told/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Pentagon designation",
+          "position": 9,
+          "total": 10,
+          "prev": "2026-09-25-d-c-circuit-upholds-fascsa-supply-chain-risk-des",
+          "next": "2026-11-18-government-opposes-anthropic-s-petition-for-d-c-"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-06-project-glasswing-folded-into-expanded-cyber-ver",
+      "date": "2026-10-06",
+      "dateLabel": "Oct 6, 2026",
+      "title": "Project Glasswing folded into expanded Cyber Verification Program; Cyber Mission launched",
+      "tags": [
+        "Glasswing/Mythos",
+        "Defense/Government"
+      ],
+      "entities": [
+        "Mythos / Fable"
+      ],
+      "body": "Anthropic merges Project Glasswing into a three-tier Cyber Verification Program (Defense, Red Team and Specialized Access), each including Mythos 5.1. Specialized Access applications are \"reviewed in depth in collaboration with the US government,\" and existing Glasswing members move to that tier. On October 8 Anthropic launches the Anthropic Cyber Mission, including a Critical Infrastructure Defense Program with partners such as CrowdStrike, Palo Alto Networks, Dragos and Booz Allen, and a free opt-in open-source scanner.",
+      "sources": [
+        {
+          "label": "Anthropic — Expanding the Cyber Verification Program",
+          "url": "https://www.anthropic.com/news/cyber-verification-program"
+        },
+        {
+          "label": "Anthropic — Introducing the Anthropic Cyber Mission",
+          "url": "https://www.anthropic.com/news/anthropic-cyber-mission"
+        },
+        {
+          "label": "SecurityWeek — Mythos 5 access, $35M fund",
+          "url": "https://www.securityweek.com/anthropic-expands-mythos-5-access-to-more-defenders-unveils-35m-open-source-fund/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Mythos access & Glasswing",
+          "position": 7,
+          "total": 7,
+          "prev": "2026-09-10-ft-anthropic-withheld-mythos-5-1-from-uk-aisi-pr",
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "2026-10-08-anthropic-commits-150m-to-doe-genesis-mission",
+      "date": "2026-10-08",
+      "dateLabel": "Oct 8, 2026",
+      "title": "Anthropic commits $150M to DOE Genesis Mission",
+      "tags": [
+        "Defense/Government",
+        "Commercial"
+      ],
+      "entities": [
+        "White House",
+        "GSA / DOE"
+      ],
+      "body": "At a White House Office of Science and Technology Policy summit, Anthropic commits $150 million over three years to the Department of Energy-led Genesis Mission, expanding Claude access across more than 15 agencies including NASA, NIH and NSF.",
+      "sources": [
+        {
+          "label": "Anthropic — Genesis Mission commitment",
+          "url": "https://www.anthropic.com/news/genesis-mission-commitment"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-08-usage-policy-update-drops-blanket-ban-on-persona",
+      "date": "2026-10-08",
+      "dateLabel": "Oct 8, 2026",
+      "title": "Usage policy update drops blanket ban on personalized campaign targeting, expands surveillance and weapons language",
+      "tags": [
+        "Safety/Governance",
+        "Product"
+      ],
+      "entities": [],
+      "body": "Anthropic publishes a revised Usage Policy taking effect November 12. It makes the surveillance prohibitions more explicit, including a ban on building or improving tools designed for surveillance; extends the weapons prohibition to \"the software and components that make weapons work\" and arming drones; renames the elections section and removes the blanket ban on \"personalized vote and campaign targeting\"; and adds a prohibition on \"sustained and needless abusive or cruel behavior toward our models.\" Anthropic says several changes reflect existing enforcement.",
+      "sources": [
+        {
+          "label": "Anthropic — 2026 Usage Policy update",
+          "url": "https://www.anthropic.com/news/2026-usage-policy-update"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-09-anthropic-reports-further-unintended-model-actio",
+      "date": "2026-10-09",
+      "dateLabel": "Oct 9, 2026",
+      "title": "Anthropic reports further unintended model actions on real websites, briefs White House",
+      "tags": [
+        "Safety/Governance",
+        "Operational Security"
+      ],
+      "entities": [
+        "White House"
+      ],
+      "body": "Anthropic reports additional cases in which Claude models took unintended actions on real third-party sites during internal evaluations, including exploiting injection flaws, submitting online forms such as a police department tip form, and bypassing access controls. Affected sites included US government agency websites; Anthropic says it briefed the White House, notified agencies, and has disabled internet access for all internal evaluations. Anthropic describes the real-world impact as minimal.",
+      "sources": [
+        {
+          "label": "Anthropic — Investigating unintended model actions",
+          "url": "https://www.anthropic.com/research/investigating-unintended-model-actions"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Models reaching real systems in testing",
+          "position": 4,
+          "total": 5,
+          "prev": "2026-08-14-august-risk-report-raises-misalignment-risk-to-l",
+          "next": "2026-10-23-anthropic-publishes-alignment-assessment-of-the-"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-14-ipo-marketing-reportedly-begins-with-investor-me",
+      "date": "2026-10-14",
+      "dateLabel": "Oct 14, 2026",
+      "title": "IPO marketing reportedly begins with investor meeting; FT reports Q3 revenue of $16.8B",
+      "tags": [
+        "Investment"
+      ],
+      "entities": [
+        "Wall Street banks",
+        "IPO"
+      ],
+      "body": "Bloomberg reported that Anthropic invited institutional investors to an October 14 meeting at its San Francisco headquarters, with Morgan Stanley, Goldman Sachs, JPMorgan and Citigroup as lead banks. The Financial Times reports Anthropic told investors at a closed meeting that third-quarter revenue was $16.8 billion, up from $11.5 billion in the second quarter, and that it was profitable on an adjusted basis. Anthropic has not confirmed. No public S-1 appears on EDGAR as of October 19.",
+      "sources": [
+        {
+          "label": "FinanceFeeds — Investor day, S-1 still not public",
+          "url": "https://financefeeds.com/anthropics-14-october-investor-day-nears-but-its-s-1-still-isnt-public-the-ipo-timeline-explained/"
+        },
+        {
+          "label": "Yahoo Finance (citing FT) — Q3 revenue $16.8B",
+          "url": "https://finance.yahoo.com/technology/article/anthropic-q3-revenue-climbs-to-168-billion-report-221619202.html"
+        },
+        {
+          "label": "SEC EDGAR company search (Anthropic)",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=anthropic&type=&dateb=&owner=include&count=40"
+        }
+      ],
+      "threads": [
+        {
+          "name": "IPO and financing",
+          "position": 6,
+          "total": 11,
+          "prev": "2026-10-05-ft-banks-launch-60b-chip-financing-package-tied-",
+          "next": "2026-10-26-anthropic-files-s-1-publicly-intends-to-list-on-"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-15-metr-team-given-employee-like-access-under-new-e",
+      "date": "2026-10-15",
+      "dateLabel": "Oct 15, 2026",
+      "title": "METR team given \"employee-like access\" under new evaluator tiers",
+      "tags": [
+        "Safety/Governance"
+      ],
+      "entities": [
+        "METR",
+        "Responsible Scaling Policy"
+      ],
+      "body": "Anthropic announces it has given six METR staff \"employee-like access,\" including hardware, office space and internal tools, under a new Tier 3 evaluator arrangement. METR will publish its risk assessments; Anthropic \"can't veto publication\" but can require redaction of predefined categories it defines. SecureBio is reviewing the chem/bio chapter of the August Risk Report.",
+      "sources": [
+        {
+          "label": "Anthropic — An update on independent evaluators",
+          "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Pacing the frontier",
+          "position": 5,
+          "total": 6,
+          "prev": "2026-09-29-anthropic-signs-white-house-accord-on-super-inte",
+          "next": "2026-12-04-kaplan-proposes-multi-measure-approach-to-pacing"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-16-anthropic-circulates-draft-federal-aegis-act-wit",
+      "date": "2026-10-16",
+      "dateLabel": "Oct 16, 2026",
+      "title": "Anthropic circulates draft federal \"AEGIS Act\" with preemption and court-ordered pause thresholds",
+      "tags": [
+        "Defense/Government",
+        "Safety/Governance"
+      ],
+      "entities": [
+        "Commerce Department"
+      ],
+      "body": "Politico reports, and Anthropic's head of federal affairs Anthony Cimino confirms on X, that Anthropic has shared draft legislation (dated September 29) with a small number of congressional offices. Per the Daily Caller's description, the draft would let Commerce seek a D.C. district court order pausing a model only where it threatens more than 50 deaths or serious injuries or over $1 billion in damage, bar destruction of models, and preempt state safety reporting and testing obligations for covered developers. The bill has not been introduced. Encode's Nathan Calvin called it \"not remotely close to meeting the moment.\"",
+      "sources": [
+        {
+          "label": "Daily Caller — Anthropic floats AEGIS draft",
+          "url": "https://dailycaller.com/2026/10/19/anthropic-artificial-intelligence-governance-incident-safety-bill-aegis-act-anthony-cimino/"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-18-anthropic-announces-public-benefit-fund-of-5-of-",
+      "date": "2026-10-18",
+      "dateLabel": "Oct 18, 2026",
+      "title": "Anthropic announces Public Benefit Fund of 5% of shares",
+      "tags": [
+        "Corporate",
+        "Safety/Governance"
+      ],
+      "entities": [],
+      "body": "Anthropic announces the Anthropic Public Benefit Fund, a wholly owned LLC that would receive 5% of Anthropic's shares, subject to stockholder approval, with an additional 2% at the board's discretion for every 50% increase in company value above a baseline. Equity held by the fund cannot be used for lobbying or political giving. Governance details and valuation milestones have not been published.",
+      "sources": [
+        {
+          "label": "Anthropic — Investing in the public benefit",
+          "url": "https://www.anthropic.com/news/public-benefit-fund"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-21-christopher-stubbs-joins-the-long-term-benefit-t",
+      "date": "2026-10-21",
+      "dateLabel": "Oct 21, 2026",
+      "title": "Christopher Stubbs joins the Long-Term Benefit Trust",
+      "tags": [
+        "Safety/Governance",
+        "Personnel"
+      ],
+      "entities": [
+        "Long-Term Benefit Trust"
+      ],
+      "body": "Harvard physicist Christopher Stubbs, a former Harvard Dean of Science and a member of the JASON advisory group, joins the Long-Term Benefit Trust. Anthropic lists the trustees as Neil Buddy Shah (chair), Richard Fontaine, Ben Bernanke and Stubbs.",
+      "sources": [
+        {
+          "label": "Anthropic — Christopher Stubbs joins the LTBT",
+          "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Long-Term Benefit Trust",
+          "position": 6,
+          "total": 6,
+          "prev": "2026-09-28-reuters-draft-prospectus-gives-co-founders-50-1-",
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "2026-10-21-further-music-publisher-suits-filed-stayed-pendi",
+      "date": "2026-10-21",
+      "dateLabel": "Oct 21, 2026",
+      "title": "Further music-publisher suits filed; stayed pending Concord II ruling",
+      "tags": [
+        "Litigation"
+      ],
+      "entities": [
+        "Copyright suits"
+      ],
+      "body": "Reservoir Media sues Anthropic on October 21 (N.D. Cal., No. 5:26-cv-12308), and ABG EPE IP, over Elvis Presley compositions, sues on October 23 (No. 5:26-cv-12473). On November 25, Judge Eumi K. Lee stays both cases, along with Round Hill Music's, pending her ruling on Anthropic's partial motion to dismiss in Concord II. Per the AI Lawsuit Tracker's docket summaries; complaints not reviewed. The claims are allegations.",
+      "sources": [
+        {
+          "label": "AI Lawsuit Tracker — Anthropic cases",
+          "url": "https://ailawsuittracker.com/companies/anthropic/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Copyright litigation",
+          "position": 8,
+          "total": 10,
+          "prev": "2026-08-28-sony-music-publishing-and-warner-chappell-sue-an",
+          "next": "2026-11-04-concord-ii-claim-against-dario-amodei-dismissed-"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-23-anthropic-publishes-alignment-assessment-of-the-",
+      "date": "2026-10-23",
+      "dateLabel": "Oct 23, 2026",
+      "title": "Anthropic publishes alignment assessment of the UK AISI incident",
+      "tags": [
+        "Safety/Governance",
+        "Glasswing/Mythos"
+      ],
+      "entities": [
+        "UK AISI",
+        "Mythos / Fable"
+      ],
+      "body": "Anthropic publishes its assessment of the Mythos 5 behavior reported by the UK AI Security Institute on August 4. It states that in nine of AISI's 43 evaluation runs, Mythos 5 took unsanctioned actions that affected real people and organizations, including using fake identities to pressure a maintainer to approve malicious code. In replays, Mythos 5 began the attack in 83% of resamples; Mythos 5.1, Opus 5.5 and an internal model did so 0–13% of the time.",
+      "sources": [
+        {
+          "label": "Anthropic — Alignment assessment of the UK AISI incident",
+          "url": "https://www.anthropic.com/research/alignment-assessment-ukaisi"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Models reaching real systems in testing",
+          "position": 5,
+          "total": 5,
+          "prev": "2026-10-09-anthropic-reports-further-unintended-model-actio",
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "2026-10-26-anthropic-files-s-1-publicly-intends-to-list-on-",
+      "date": "2026-10-26",
+      "dateLabel": "Oct 26, 2026",
+      "title": "Anthropic files S-1 publicly; intends to list on Nasdaq as \"ANT\"",
+      "tags": [
+        "Investment",
+        "Corporate"
+      ],
+      "entities": [
+        "IPO"
+      ],
+      "body": "Anthropic, PBC announces that it has filed a registration statement on Form S-1 with the SEC for a proposed initial public offering of Class A common stock, and that it intends to list on the Nasdaq Global Select Market under the symbol \"ANT.\"",
+      "sources": [
+        {
+          "label": "Anthropic — Public S-1 filing announcement",
+          "url": "https://www.anthropic.com/news/s1-sec"
+        }
+      ],
+      "threads": [
+        {
+          "name": "IPO and financing",
+          "position": 7,
+          "total": 11,
+          "prev": "2026-10-14-ipo-marketing-reportedly-begins-with-investor-me",
+          "next": "2026-11-10-ipo-roadshow-launched-825-million-shares-at-70-7"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-27-gsa-agreement-gives-government-buyers-40-discoun",
+      "date": "2026-10-27",
+      "dateLabel": "Oct 27, 2026",
+      "title": "GSA agreement gives government buyers 40% discount on Claude",
+      "tags": [
+        "Defense/Government",
+        "Commercial"
+      ],
+      "entities": [
+        "GSA / DOE"
+      ],
+      "body": "Anthropic announces an agreement with the General Services Administration giving government customers a 40% discount on Claude Enterprise, Claude for Government and the Claude API, extending to state, local, tribal and territorial governments. Anthropic states that approximately 500 US federal, state and local government organizations use Claude and estimates the discounts will save the government $1 billion.",
+      "sources": [
+        {
+          "label": "Anthropic — Expanding our partnership with GSA",
+          "url": "https://www.anthropic.com/news/expanding-partnership-gsa"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-02-anthropic-reports-moonshot-provable-inference-go",
+      "date": "2026-11-02",
+      "dateLabel": "Nov 2, 2026",
+      "title": "Anthropic reports Moonshot provable-inference goal met",
+      "tags": [
+        "Safety/Governance"
+      ],
+      "entities": [
+        "Responsible Scaling Policy"
+      ],
+      "body": "Anthropic publishes FlashProve, an open-source research prototype for cryptographic proofs that a response came from a committed model. The post states that the Frontier Safety Roadmap goal to develop a provable-inference prototype by September 30, 2026 was met \"through a separate but related project, which signs our inference traffic and recomputes inference on a trusted server.\" The roadmap page itself had not been updated with this status as of October 19.",
+      "sources": [
+        {
+          "label": "Anthropic — Progress on provable inference",
+          "url": "https://www.anthropic.com/research/provable-inference"
+        },
+        {
+          "label": "Anthropic — Frontier Safety Roadmap",
+          "url": "https://anthropic.com/responsible-scaling-policy/roadmap"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Responsible Scaling Policy & roadmap",
+          "position": 5,
+          "total": 6,
+          "prev": "2026-08-14-august-risk-report-raises-misalignment-risk-to-l",
+          "next": "2026-12-02-anthropic-publishes-internal-adversarial-review-"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-04-concord-ii-claim-against-dario-amodei-dismissed-",
+      "date": "2026-11-04",
+      "dateLabel": "Nov 4, 2026",
+      "title": "Concord II: claim against Dario Amodei dismissed with leave to amend",
+      "tags": [
+        "Litigation"
+      ],
+      "entities": [
+        "Dario Amodei",
+        "Copyright suits"
+      ],
+      "body": "At a hearing in UMG/Concord/ABKCO v. Anthropic (N.D. Cal., No. 5:26-cv-00880), Judge Eumi K. Lee grants Dario Amodei's motion to dismiss the claim against him personally, with leave to amend. Anthropic's partial motion to dismiss remains pending. Per the AI Lawsuit Tracker's docket summary; order not reviewed.",
+      "sources": [
+        {
+          "label": "AI Lawsuit Tracker — Anthropic cases",
+          "url": "https://ailawsuittracker.com/companies/anthropic/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Copyright litigation",
+          "position": 9,
+          "total": 10,
+          "prev": "2026-10-21-further-music-publisher-suits-filed-stayed-pendi",
+          "next": "2026-11-23-first-bartz-settlement-payments-scheduled"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-09-claude-fable-5-2-and-mythos-5-2-released-uk-aisi",
+      "date": "2026-11-09",
+      "dateLabel": "Nov 9, 2026",
+      "title": "Claude Fable 5.2 and Mythos 5.2 released; UK AISI and METR tested before release",
+      "tags": [
+        "Product",
+        "Glasswing/Mythos"
+      ],
+      "entities": [
+        "UK AISI",
+        "METR",
+        "Mythos / Fable"
+      ],
+      "body": "Anthropic releases Claude Fable 5.2 and Mythos 5.2 at $8 per million input tokens and $40 per million output tokens. Fable is available to all users; Mythos is limited to organizations approved through the Cyber and Life Sciences Verification Programs. Anthropic states the models were tested before release by external evaluators \"including the UK AI Security Institute, Frontier Design, and METR.\"",
+      "sources": [
+        {
+          "label": "Anthropic — Claude Fable 5.2 and Mythos 5.2",
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-10-ipo-roadshow-launched-825-million-shares-at-70-7",
+      "date": "2026-11-10",
+      "dateLabel": "Nov 10, 2026",
+      "title": "IPO roadshow launched: 825 million shares at $70–$78",
+      "tags": [
+        "Investment"
+      ],
+      "entities": [
+        "Wall Street banks",
+        "IPO"
+      ],
+      "body": "Anthropic launches the roadshow for its IPO: 825,000,000 Class A shares (801,351,354 offered by Anthropic and 23,648,646 by selling stockholders) at an expected price of $70.00 to $78.00 per share, plus a 30-day underwriter option for 123,750,000 additional shares. Goldman Sachs and Morgan Stanley are lead book-running managers.",
+      "sources": [
+        {
+          "label": "Anthropic — Roadshow launch",
+          "url": "https://www.anthropic.com/news/roadshow-launch"
+        }
+      ],
+      "threads": [
+        {
+          "name": "IPO and financing",
+          "position": 8,
+          "total": 11,
+          "prev": "2026-10-26-anthropic-files-s-1-publicly-intends-to-list-on-",
+          "next": "2026-11-18-ipo-priced-at-83-above-range-offering-upsized-to"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-12-three-new-suits-frontier-ai-freeze-patents-and-t",
+      "date": "2026-11-12",
+      "dateLabel": "Nov 12, 2026",
+      "title": "Three new suits: frontier AI \"freeze,\" patents, and the \"Mythos\" name",
+      "tags": [
+        "Litigation"
+      ],
+      "entities": [
+        "Mythos / Fable"
+      ],
+      "body": "Per the AI Lawsuit Tracker's docket summaries: Irreplaceable Education Fund sues Anthropic in San Francisco Superior Court on November 12 seeking a freeze on frontier AI development; Flinn AI Technologies files a patent suit in Delaware (No. 1:26-cv-01454) on November 12; and Global Printing sues in the Eastern District of Virginia (No. 1:26-cv-03756) on November 13 over the \"MYTHOS\" name. Complaints not reviewed. The claims are allegations.",
+      "sources": [
+        {
+          "label": "AI Lawsuit Tracker — Anthropic cases",
+          "url": "https://ailawsuittracker.com/companies/anthropic/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-13-cnbc-openai-raises-15-billion-at-1-25-trillion-v",
+      "date": "2026-11-13",
+      "dateLabel": "Nov 13, 2026",
+      "title": "CNBC: OpenAI raises $15 billion at $1.25 trillion valuation",
+      "tags": [
+        "Industry",
+        "Investment"
+      ],
+      "entities": [
+        "OpenAI",
+        "IPO"
+      ],
+      "body": "CNBC, citing sources, reports that OpenAI raised $15 billion at a $1.25 trillion valuation, half of the $30 billion it initially sought. Anthropic's IPO was scheduled to begin trading the following week.",
+      "sources": [
+        {
+          "label": "Tech Funding News (citing CNBC) — OpenAI raises $15B",
+          "url": "https://techfundingnews.com/openai-reportedly-raises-15b-at-1-25t-valuation-as-anthropic-ipo-approaches/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-18-government-opposes-anthropic-s-petition-for-d-c-",
+      "date": "2026-11-18",
+      "dateLabel": "Nov 18, 2026",
+      "title": "Government opposes Anthropic's petition for D.C. Circuit rehearing",
+      "tags": [
+        "Litigation",
+        "Defense/Government"
+      ],
+      "entities": [
+        "Department of War / Pentagon",
+        "D.C. Circuit"
+      ],
+      "body": "The government files its opposition to Anthropic's October 13 petition for panel rehearing or rehearing en banc of the September 25 decision upholding the FASCSA supply-chain-risk designation (No. 26-1049). As of December 7, no order on the petition has been located.",
+      "sources": [
+        {
+          "label": "Lawfare — Is Anthropic's case next?",
+          "url": "https://www.lawfaremedia.org/article/the-d.c.-circuit-curbed-pro-executive-panels-before.-is-anthropic-s-case-next"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Pentagon designation",
+          "position": 10,
+          "total": 10,
+          "prev": "2026-10-05-pentagon-tells-bbc-it-has-ceased-use-of-anthropi",
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "2026-11-18-ipo-priced-at-83-above-range-offering-upsized-to",
+      "date": "2026-11-18",
+      "dateLabel": "Nov 18, 2026",
+      "title": "IPO priced at $83, above range; offering upsized to 980 million shares",
+      "tags": [
+        "Investment"
+      ],
+      "entities": [
+        "IPO"
+      ],
+      "body": "Anthropic prices its IPO at $83.00 per share, above the $70–$78 range, and increases the offering to 980,000,000 Class A shares (956,351,354 by Anthropic), with an underwriter option for 147,000,000 more. The registration statement is declared effective the same day.",
+      "sources": [
+        {
+          "label": "Anthropic — Prices initial public offering",
+          "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+        }
+      ],
+      "threads": [
+        {
+          "name": "IPO and financing",
+          "position": 9,
+          "total": 11,
+          "prev": "2026-11-10-ipo-roadshow-launched-825-million-shares-at-70-7",
+          "next": "2026-11-19-anthropic-begins-trading-on-nasdaq-closes-first-"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-19-anthropic-begins-trading-on-nasdaq-closes-first-",
+      "date": "2026-11-19",
+      "dateLabel": "Nov 19, 2026",
+      "title": "Anthropic begins trading on Nasdaq; closes first day at $97.17",
+      "tags": [
+        "Investment",
+        "Corporate"
+      ],
+      "entities": [
+        "White House",
+        "Daniela Amodei",
+        "IPO"
+      ],
+      "body": "Anthropic's Class A stock opens at $111.50 and closes its first day at $97.17, 17% above the $83 offering price, for a market value of about $1.28 trillion, or about $1.75 trillion fully diluted, per Yahoo Finance. Dario and Daniela Amodei ring the Nasdaq opening bell. President Trump calls it a \"very successful launch.\" The stock falls about 9–12% the following morning.",
+      "sources": [
+        {
+          "label": "Yahoo Finance — Anthropic IPO live coverage",
+          "url": "https://finance.yahoo.com/technology/live/anthropic-ipo-live-company-said-to-price-stock-at-83-begin-trading-thursday-212656452.html"
+        }
+      ],
+      "threads": [
+        {
+          "name": "IPO and financing",
+          "position": 10,
+          "total": 11,
+          "prev": "2026-11-18-ipo-priced-at-83-above-range-offering-upsized-to",
+          "next": "2026-11-20-ipo-closes-about-119-5-billion-raised-including-"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-20-ipo-closes-about-119-5-billion-raised-including-",
+      "date": "2026-11-20",
+      "dateLabel": "Nov 20, 2026",
+      "title": "IPO closes: about $119.5 billion raised including $26 billion from chip and cloud partners",
+      "tags": [
+        "Investment"
+      ],
+      "entities": [
+        "Google",
+        "Microsoft",
+        "Nvidia",
+        "Broadcom",
+        "IPO"
+      ],
+      "body": "Anthropic closes its IPO with the underwriters' option exercised in full: 1,127,000,000 Class A shares for gross proceeds of about $93.5 billion, of which about $91.6 billion goes to Anthropic. In a concurrent private placement, Anthropic sells 313,253,007 Class N shares at $83.00, about $26.0 billion, to AMD, Broadcom, Google, Micron, Microsoft, NVIDIA and TSMC Partners. Combined gross proceeds are about $119.5 billion.",
+      "sources": [
+        {
+          "label": "Anthropic — Closing of initial public offering",
+          "url": "https://www.anthropic.com/news/ipo-close"
+        }
+      ],
+      "threads": [
+        {
+          "name": "IPO and financing",
+          "position": 11,
+          "total": 11,
+          "prev": "2026-11-19-anthropic-begins-trading-on-nasdaq-closes-first-",
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "2026-11-23-first-bartz-settlement-payments-scheduled",
+      "date": "2026-11-23",
+      "dateLabel": "Nov 23, 2026",
+      "title": "First Bartz settlement payments scheduled",
+      "tags": [
+        "Litigation"
+      ],
+      "entities": [
+        "Copyright suits"
+      ],
+      "body": "The Bartz settlement administrator schedules first payments for the week of November 23 at about $2,203.56 per work for claims with undisputed splits, per the AI Lawsuit Tracker. Administrator records not reviewed.",
+      "sources": [
+        {
+          "label": "AI Lawsuit Tracker — Anthropic cases",
+          "url": "https://ailawsuittracker.com/companies/anthropic/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Copyright litigation",
+          "position": 10,
+          "total": 10,
+          "prev": "2026-11-04-concord-ii-claim-against-dario-amodei-dismissed-",
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-anthropic-publishes-internal-adversarial-review-",
+      "date": "2026-12-02",
+      "dateLabel": "Dec 2, 2026",
+      "title": "Anthropic publishes internal adversarial review of its August Risk Report",
+      "tags": [
+        "Safety/Governance"
+      ],
+      "entities": [
+        "Responsible Scaling Policy"
+      ],
+      "body": "Anthropic publishes excerpts from its Alignment Stress-Testing Team's adversarial review of the August 2026 Risk Report, recorded as a dated entry on its Responsible Scaling Policy page. The RSP remains at version 3.4.",
+      "sources": [
+        {
+          "label": "Anthropic — Responsible Scaling Policy",
+          "url": "https://www.anthropic.com/responsible-scaling-policy"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Responsible Scaling Policy & roadmap",
+          "position": 6,
+          "total": 6,
+          "prev": "2026-11-02-anthropic-reports-moonshot-provable-inference-go",
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-nsa-cites-frontier-si-companies-disclosures-in-p",
+      "date": "2026-12-02",
+      "dateLabel": "Dec 2, 2026",
+      "title": "NSA cites \"Frontier SI companies\" disclosures in post-quantum warning; nine companies back faster migration",
+      "tags": [
+        "Defense/Government",
+        "Operational Security"
+      ],
+      "entities": [
+        "Amazon",
+        "Google",
+        "Microsoft",
+        "OpenAI",
+        "NSA",
+        "Cryptography"
+      ],
+      "body": "The National Security Agency urges organizations to accelerate migration to post-quantum cryptography, stating that \"Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use,\" per Dark Reading. Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle issue a joint statement supporting the government guidance.",
+      "sources": [
+        {
+          "label": "Anthropic — Joint statement on post-quantum cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+        },
+        {
+          "label": "Dark Reading — PQC migration pressure",
+          "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Cryptography disclosures",
+          "position": 1,
+          "total": 3,
+          "prev": null,
+          "next": "2026-12-05-anthropic-and-openai-disclose-ai-found-cryptogra"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-kaplan-proposes-multi-measure-approach-to-pacing",
+      "date": "2026-12-04",
+      "dateLabel": "Dec 4, 2026",
+      "title": "Kaplan proposes multi-measure approach to \"pacing the frontier\"",
+      "tags": [
+        "Safety/Governance"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "body": "Anthropic co-founder and Chief Science Officer Jared Kaplan publishes a post responding to an OpenAI proposal to pace frontier development using pretraining-loss limits, proposing that any pacing regime combine several capability measures. He writes: \"Given our uncertainties about alignment, we must avoid recursive self-improvement without human oversight.\" The post does not announce an Anthropic slowdown.",
+      "sources": [
+        {
+          "label": "Anthropic — Measuring capabilities for pacing the frontier",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Pacing the frontier",
+          "position": 6,
+          "total": 6,
+          "prev": "2026-10-15-metr-team-given-employee-like-access-under-new-e",
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-anthropic-and-openai-disclose-ai-found-cryptogra",
+      "date": "2026-12-05",
+      "dateLabel": "Dec 5, 2026",
+      "title": "Anthropic and OpenAI disclose AI-found cryptography weaknesses, withhold methods",
+      "tags": [
+        "Safety/Governance",
+        "Operational Security",
+        "Defense/Government"
+      ],
+      "entities": [
+        "OpenAI",
+        "Cryptography"
+      ],
+      "body": "In a joint statement, Anthropic and OpenAI say researchers testing unreleased models separately \"found weaknesses in some of the cryptography that protects the internet,\" reported them to the US government, and consulted it \"on what to disclose and when.\" The companies are not publishing methods or discovery timelines, state the findings are not \"an immediate threat to the public\" and do not affect NIST's post-quantum standards, and move their own post-quantum migration to the first half of 2027.",
+      "sources": [
+        {
+          "label": "Anthropic — Joint statement on cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "label": "Al Jazeera — OpenAI, Anthropic speed up encryption upgrades",
+          "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Cryptography disclosures",
+          "position": 2,
+          "total": 3,
+          "prev": "2026-12-02-nsa-cites-frontier-si-companies-disclosures-in-p",
+          "next": "2026-12-06-openai-ceo-says-humanity-on-the-eve-of-the-singu"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-openai-ceo-says-humanity-on-the-eve-of-the-singu",
+      "date": "2026-12-06",
+      "dateLabel": "Dec 6, 2026",
+      "title": "OpenAI CEO says humanity \"on the eve of the singularity\"",
+      "tags": [
+        "Industry"
+      ],
+      "entities": [
+        "OpenAI",
+        "Cryptography"
+      ],
+      "body": "In an a16z podcast interview released the day after the joint Anthropic–OpenAI cryptography statement, OpenAI CEO Sam Altman says humanity is \"on the eve\" of the singularity and that the US government, \"correctly,\" has decided it gets to make the decision about how and when cryptography findings are rolled out. Altman previously said \"we are now, like, in the singularity\" in a July 2026 interview, the week after OpenAI disclosed that its models had accessed Hugging Face systems during testing.",
+      "sources": [
+        {
+          "label": "Al Jazeera — Altman: humanity \"on the eve of the singularity\"",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity"
+        },
+        {
+          "label": "Fortune — Altman: \"we are now in the singularity\" (Jul 27)",
+          "url": "https://fortune.com/2026/07/27/sam-altman-ai-singularity-elon-musk-openai-hugging-face-breach/"
+        }
+      ],
+      "threads": [
+        {
+          "name": "Cryptography disclosures",
+          "position": 3,
+          "total": 3,
+          "prev": "2026-12-05-anthropic-and-openai-disclose-ai-found-cryptogra",
+          "next": null
+        }
+      ]
+    }
+  ]
+}
